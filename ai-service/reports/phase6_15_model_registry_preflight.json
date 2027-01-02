@@ -1,0 +1,35 @@
+{
+  "phase": "6.15",
+  "status": "REGISTRY_PREFLIGHT_COMPLETED_CANDIDATE_QUARANTINED",
+  "candidate_model": "tfidf_ovr_sgd_jd_skill_consensus_model",
+  "candidate_model_version": "phase6_13_d03bef2a6631",
+  "artifact_sha256_verified": true,
+  "phase6_13_report_sha256_verified": true,
+  "phase6_14_gate_report_status": "DIAGNOSTICS_COMPLETED_RELEASE_BLOCKED",
+  "registry_registration_allowed": false,
+  "approval_allowed": false,
+  "activation_allowed": false,
+  "deployment_allowed": false,
+  "blocking_gates": [
+    "test_label_vocabulary_coverage_at_least_95_percent",
+    "independent_human_ground_truth_available",
+    "production_activation"
+  ],
+  "test_label_vocabulary_coverage": 0.8260303687635575,
+  "human_ground_truth_verified": false,
+  "outputs": {
+    "candidate_manifest": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_15_candidate_registry_manifest.json",
+    "preflight_report": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_15_model_registry_preflight.json"
+  },
+  "safety": {
+    "model_trained": false,
+    "artifact_modified": false,
+    "artifact_copied_to_deployment_root": false,
+    "database_modified": false,
+    "taxonomy_modified": false,
+    "model_registered": false,
+    "model_approved": false,
+    "model_activated": false,
+    "model_deployed": false
+  }
+}

@@ -1,0 +1,458 @@
+﻿record_id,title,weak_label_count,predicted_count,false_positive_count,false_negative_count,false_positive_skills,false_negative_skills,error_status,label_type
+keerthanshetty-00863,Principal Data Scientist Fintech Lending Capital,12,4,0,8,[],"[""AWS"", ""Git"", ""PyTorch"", ""Scala"", ""Spark"", ""statistical modeling"", ""Statistics"", ""TensorFlow""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00323,Data Science Senior Consultant,12,13,4,3,"[""AWS"", ""Scala"", ""Snowflake"", ""Spark""]","[""Computer Vision"", ""Data Analysis"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01013,Lead Data Science Analyst Economic Capital,7,4,2,5,"[""statistical analysis"", ""Statistics""]","[""data mining"", ""Python"", ""SQL"", ""statistical modeling"", ""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02037,Senior Data Scientist Product,8,5,2,5,"[""SQL"", ""Statistics""]","[""AWS"", ""data mining"", ""Deep Learning"", ""Git"", ""Snowflake""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02256,Data Scientist,8,5,2,5,"[""Deep Learning"", ""SQL""]","[""AWS"", ""Computer Vision"", ""JAVA"", ""Scala"", ""statistical analysis""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02324,Data Scientist Brand Protection,9,8,3,4,"[""data mining"", ""Scala"", ""Statistics""]","[""Deep Learning"", ""JAVA"", ""statistical analysis"", ""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02550,Lead Data Science Consultant,10,7,2,5,"[""AWS"", ""PyTorch""]","[""Deep Learning"", ""NLP"", ""Spark"", ""Statistics"", ""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01530,Data Scientist Ii,9,5,1,5,"[""data mining""]","[""AWS"", ""Scala"", ""Spark"", ""statistical analysis"", ""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01887,Decision Scientist Marketing Analytics,4,6,4,2,"[""Data Analysis"", ""Machine Learning"", ""Statistics"", ""TensorFlow""]","[""Data Science"", ""statistical analysis""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00044,Lead Data Scientist,11,8,1,4,"[""statistical analysis""]","[""AWS"", ""Data Analysis"", ""Hadoop"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00479,Data Scientist,7,4,1,4,"[""statistical analysis""]","[""Data Analysis"", ""Deep Learning"", ""SQL"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00511,Data Science Lead Us Canada,8,3,0,5,[],"[""Data Analysis"", ""Machine Learning"", ""Scala"", ""Spark"", ""statistical analysis""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00712,Principal Data Scientist,6,3,1,4,"[""TensorFlow""]","[""AWS"", ""Data Science"", ""PyTorch"", ""Snowflake""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01089,Research Scientist Engineer Speech Recognition,4,5,3,2,"[""data mining"", ""Deep Learning"", ""JAVA""]","[""SQL"", ""statistical modeling""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01288,Senior Data Scientist,5,6,3,2,"[""Data Analysis"", ""Machine Learning"", ""statistical analysis""]","[""NLP"", ""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01517,Data Scientist Developer Empowerment,4,5,3,2,"[""Data Analysis"", ""Data Science"", ""statistical analysis""]","[""Git"", ""Python""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01789,Sr Data Scientist Search Recommendations,7,8,3,2,"[""data mining"", ""Deep Learning"", ""Natural Language Processing""]","[""AWS"", ""NLP""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02345,Sr Manager Of Data Science Analytics,8,3,0,5,[],"[""Data Analysis"", ""Hadoop"", ""SQL"", ""statistical modeling"", ""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02395,Senior Data Scientist,7,4,1,4,"[""PyTorch""]","[""Data Science"", ""Git"", ""NLP"", ""Snowflake""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02493,Staff Data Scientist,7,4,1,4,"[""Deep Learning""]","[""Natural Language Processing"", ""Spark"", ""SQL"", ""TensorFlow""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00068,Sr Data Scientist,4,4,2,2,"[""Python"", ""Spark""]","[""Computer Vision"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00069,Data Scientist,3,3,2,2,"[""Machine Learning"", ""Python""]","[""Computer Vision"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00131,Lead Data Scientist,3,5,3,1,"[""Hadoop"", ""Python"", ""SQL""]","[""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00151,Data Scientist,5,7,3,1,"[""PyTorch"", ""statistical analysis"", ""TensorFlow""]","[""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00178,Senior Data Scientist Growth Personalization,7,3,0,4,[],"[""Data Analysis"", ""data mining"", ""Data Science"", ""statistical modeling""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00278,Data Scientist Statistics Usa,8,4,0,4,[],"[""AWS"", ""Data Analysis"", ""statistical modeling"", ""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00337,Data Scientist Personal Loan,5,5,2,2,"[""Deep Learning"", ""NLP""]","[""Python"", ""SQL""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00398,Senior Research Scientist Algorithms Engineering,6,6,2,2,"[""Data Science"", ""Natural Language Processing""]","[""Python"", ""Scala""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00475,Data Scientist Lead,4,6,3,1,"[""JAVA"", ""Python"", ""TensorFlow""]","[""NLP""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00484,Principal Data Scientist Marketing Algorithms,7,5,1,3,"[""Computer Vision""]","[""Hadoop"", ""Python"", ""Spark""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00586,Associate Data Analyst Health Data Scientist R Gis Remote,0,4,4,0,"[""Data Analysis"", ""Python"", ""SQL"", ""Tableau""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00611,Senior Data Scientist Delivery Technology,4,6,3,1,"[""Python"", ""SQL"", ""Statistics""]","[""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00624,Financial Data Scientist Systems And Automation,6,6,2,2,"[""Spark"", ""Tableau""]","[""Hadoop"", ""Machine Learning""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00688,Manager Data Science,9,5,0,4,[],"[""AWS"", ""Computer Vision"", ""Natural Language Processing"", ""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00755,Hr Decision Science Analyst,6,4,1,3,"[""data mining""]","[""Deep Learning"", ""NLP"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00813,Data Scientist,2,4,3,1,"[""AWS"", ""Deep Learning"", ""SQL""]","[""Python""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00951,Data Scientist Senior Or Lead Neural Networks,6,4,1,3,"[""Data Science""]","[""Hadoop"", ""Neural Networks"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00990,Decision Scientist,6,4,1,3,"[""Machine Learning""]","[""Data Analysis"", ""data mining"", ""statistical modeling""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01059,Lead Data Scientist Financial Forecasting,4,4,2,2,"[""Snowflake"", ""Tableau""]","[""Machine Learning"", ""SQL""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01204,Data Scientist,4,4,2,2,"[""Machine Learning"", ""statistical analysis""]","[""Python"", ""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01261,Senior Data Scientist Insights Udemy Business,5,7,3,1,"[""Data Analysis"", ""Hadoop"", ""statistical analysis""]","[""Spark""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01267,Data Scientist,5,3,1,3,"[""Data Science""]","[""Data Analysis"", ""Machine Learning"", ""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01286,Data Scientist,7,5,1,3,"[""Snowflake""]","[""Natural Language Processing"", ""SQL"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01351,Senior Data Scientist Machine Learning,3,5,3,1,"[""Neural Networks"", ""Python"", ""PyTorch""]","[""Data Analysis""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01356,Senior Research Scientist Wgu Academy,4,4,2,2,"[""Data Science"", ""Statistics""]","[""Data Analysis"", ""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01788,Data Scientist,6,8,3,1,"[""data mining"", ""Deep Learning"", ""Natural Language Processing""]","[""AWS""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01862,Senior Data Science Manager Pricing Promotions,5,7,3,1,"[""Snowflake"", ""Spark"", ""Tableau""]","[""Scala""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02033,Senior Data Scientist,5,5,2,2,"[""Python"", ""TensorFlow""]","[""AWS"", ""PyTorch""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02187,Data Scientist,7,7,2,2,"[""data mining"", ""TensorFlow""]","[""Deep Learning"", ""statistical analysis""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02201,Data Scientist Market Intelligence,4,4,2,2,"[""Hadoop"", ""Machine Learning""]","[""Deep Learning"", ""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02261,Data Scientist,7,5,1,3,"[""data mining""]","[""AWS"", ""NLP"", ""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00002,Senior Data Scientist,4,7,3,0,"[""AWS"", ""PyTorch"", ""Spark""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00115,Senior Data Scientist,5,2,0,3,[],"[""AWS"", ""Machine Learning"", ""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00155,Data Scientist,6,3,0,3,[],"[""Deep Learning"", ""Hadoop"", ""Python""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00164,Director Data Science Analytics,5,2,0,3,[],"[""Data Analysis"", ""SQL"", ""statistical analysis""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00287,Senior Data Scientist,3,4,2,1,"[""Python"", ""Statistics""]","[""SQL""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00309,Senior Data Scientist,4,5,2,1,"[""SQL"", ""Statistics""]","[""Data Analysis""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00336,Head Of Data Science,5,6,2,1,"[""Deep Learning"", ""NLP""]","[""Python""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00348,Junior Data Scientist,5,2,0,3,[],"[""Data Analysis"", ""Machine Learning"", ""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00449,Senior Data Scientist,5,4,1,2,"[""Python""]","[""NLP"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00494,Data Scientist,3,6,3,0,"[""AWS"", ""data mining"", ""Python""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00547,Sr Data Scientist,8,7,1,2,"[""Hadoop""]","[""Deep Learning"", ""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00551,Data Scientist Aws Support Capacity Planning,7,8,2,1,"[""data mining"", ""statistical analysis""]","[""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00609,Commercial Data Science Internship Spring,10,7,0,3,[],"[""Git"", ""PyTorch"", ""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00756,Hr Decision Scientist,4,3,1,2,"[""Tableau""]","[""Machine Learning"", ""NLP""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00759,Decision Science Analyst Senior,4,5,2,1,"[""data mining"", ""Neural Networks""]","[""Data Analysis""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00782,Data Scientist,4,5,2,1,"[""Python"", ""Statistics""]","[""Data Analysis""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00868,Research Scientist Computational Biology,2,5,3,0,"[""Data Science"", ""Deep Learning"", ""Statistics""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00915,Data Scientist,6,5,1,2,"[""data mining""]","[""JAVA"", ""Spark""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00939,Data Scientist,4,3,1,2,"[""SQL""]","[""Data Science"", ""statistical analysis""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00942,Senior Data Scientist,6,3,0,3,[],"[""Snowflake"", ""Spark"", ""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00961,Head Of Analytics Data Science,1,4,3,0,"[""JAVA"", ""Python"", ""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01028,Artificial Intelligence Leader,5,8,3,0,"[""Data Science"", ""Python"", ""PyTorch""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01034,Data Scientist,6,3,0,3,[],"[""Spark"", ""statistical modeling"", ""TensorFlow""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01044,Data Scientist,5,4,1,2,"[""Tableau""]","[""Hadoop"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01116,Applied Scientist,6,5,1,2,"[""SQL""]","[""Deep Learning"", ""Snowflake""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01332,Data Scientist Analyst,5,4,1,2,"[""Tableau""]","[""Git"", ""JAVA""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01442,Senior Data Science Analyst,3,4,2,1,"[""Machine Learning"", ""Statistics""]","[""Data Analysis""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01475,Senior Data Scientist,7,4,0,3,[],"[""Data Analysis"", ""JAVA"", ""statistical modeling""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01556,Manager Growth Marketing Analytics,3,2,1,2,"[""Python""]","[""Data Analysis"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01560,Senior Data Scientist,8,7,1,2,"[""Spark""]","[""AWS"", ""Snowflake""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01572,Lead Data Scientist,7,4,0,3,[],"[""Data Analysis"", ""Spark"", ""statistical modeling""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01736,Data Scientist Simulation,1,2,2,1,"[""Neural Networks"", ""SQL""]","[""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01817,Senior Performance Marketing Data Science Manager,3,4,2,1,"[""SQL"", ""Tableau""]","[""Machine Learning""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01855,Senior Analyst Analytics And Data Science,6,3,0,3,[],"[""Data Analysis"", ""statistical analysis"", ""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01889,Data Scientist,4,3,1,2,"[""Statistics""]","[""SQL"", ""statistical modeling""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01916,Lead Data Scientist Ios Pod,3,6,3,0,"[""Scala"", ""Spark"", ""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01957,Lead Marketing Data Scientist,5,4,1,2,"[""Snowflake""]","[""SQL"", ""statistical modeling""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01958,Growth Scientist Woocommerce,2,3,2,1,"[""Data Science"", ""SQL""]","[""statistical modeling""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01974,Data Scientist,4,3,1,2,"[""SQL""]","[""Deep Learning"", ""NLP""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02005,Data Scientist Biosensor Analytics,5,2,0,3,[],"[""Data Analysis"", ""Data Science"", ""Deep Learning""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02084,Sr Innovation Data Scientist,7,4,0,3,[],"[""Data Analysis"", ""Spark"", ""statistical modeling""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02176,Director Of Machine Learning,6,7,2,1,"[""AWS"", ""Deep Learning""]","[""SQL""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02358,Data Scientist,5,4,1,2,"[""Python""]","[""Spark"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02511,Principal Data Scientist,6,5,1,2,"[""NLP""]","[""Hadoop"", ""Spark""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02630,Data Scientist,6,5,1,2,"[""data mining""]","[""Data Analysis"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02643,Senior Data Scientist Alexa Marketing Science,4,5,2,1,"[""Data Analysis"", ""Machine Learning""]","[""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02694,Data Scientist,1,4,3,0,"[""Data Science"", ""SQL"", ""Tableau""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02700,Growth Data Scientist,4,3,1,2,"[""Machine Learning""]","[""Snowflake"", ""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00011,Data Scientist,6,4,0,2,[],"[""Data Analysis"", ""Spark""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00051,Lead Data Scientist Simulation,5,5,1,1,"[""Statistics""]","[""Deep Learning""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00052,Senior Data Scientist,5,5,1,1,"[""SQL""]","[""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00085,Associate Research Scientist,3,3,1,1,"[""Data Science""]","[""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00095,Data Scientist Iii,6,4,0,2,[],"[""Data Science"", ""Python""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00130,Senior Data Scientist Credit,3,5,2,0,"[""AWS"", ""Machine Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00152,Senior Data Scientist,4,6,2,0,"[""Natural Language Processing"", ""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00154,Devrel Data Scientist,5,7,2,0,"[""Deep Learning"", ""PyTorch""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00162,Data Scientist Product Community Team,3,5,2,0,"[""Snowflake"", ""statistical modeling""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00200,Operational Data Scientist,5,3,0,2,[],"[""Hadoop"", ""NLP""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00238,Experience Data Scientist Bring Your Voice,6,4,0,2,[],"[""Data Analysis"", ""JAVA""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00251,Senior Data Scientist Tx,6,8,2,0,"[""data mining"", ""Tableau""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00263,Data Scientist,4,6,2,0,"[""Data Analysis"", ""data mining""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00271,Associate Data Scientist,4,4,1,1,"[""AWS""]","[""Data Science""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00285,Data Science Intern,6,6,1,1,"[""Deep Learning""]","[""Data Analysis""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00298,Decision Science Analyst Ii Machine Learning Remote Work Available,3,3,1,1,"[""data mining""]","[""Machine Learning""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00369,Product Data Scientist,5,5,1,1,"[""Tableau""]","[""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00402,Data Scientist,4,6,2,0,"[""AWS"", ""Tableau""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00439,Data Scientist Ii,6,6,1,1,"[""PyTorch""]","[""SQL""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00463,Principal Data Scientist Machine Learning,4,4,1,1,"[""SQL""]","[""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00575,Data Scientist Co Op Spring,3,3,1,1,"[""Data Science""]","[""Git""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00604,Senior Applied Scientist,5,3,0,2,[],"[""Data Science"", ""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00607,Data Scientist Junior,6,8,2,0,"[""AWS"", ""JAVA""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00656,Sr Data Scientist Partnership Analytics,2,2,1,1,"[""Python""]","[""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00673,Applied Machine Learning Scientist,4,6,2,0,"[""SQL"", ""TensorFlow""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00784,Data Scientist,3,5,2,0,"[""Natural Language Processing"", ""Python""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00797,Transparent Ly Data Scientist Manager,7,5,0,2,[],"[""data mining"", ""Deep Learning""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00808,Senior Data Scientist Search And Recommendations,3,5,2,0,"[""Python"", ""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00896,Data Scientist,4,4,1,1,"[""Statistics""]","[""Tableau""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01023,Marketing Data Scientist Manager,5,5,1,1,"[""Machine Learning""]","[""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01214,Senior Applied Scientist Experimentation,3,5,2,0,"[""Data Science"", ""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01233,Senior Data Scientist,2,4,2,0,"[""Data Science"", ""Machine Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01250,Senior Data Scientist,7,5,0,2,[],"[""AWS"", ""Git""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01273,Data Scientist Intern,6,6,1,1,"[""SQL""]","[""Hadoop""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01279,Senior Data Scientist Linguistic Expert,6,6,1,1,"[""data mining""]","[""Statistics""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01381,Associate Research Scientist,2,2,1,1,"[""statistical analysis""]","[""Python""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01498,Applied Scientist Ad Targeting,4,4,1,1,"[""Data Science""]","[""TensorFlow""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01503,Data Scientist Product,6,4,0,2,[],"[""statistical modeling"", ""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01516,Data Scientist Ecommerce,3,1,0,2,[],"[""Data Science"", ""Python""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01625,Arity Data Science Manager Advertising Technology,6,4,0,2,[],"[""AWS"", ""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01646,Senior Data Scientist Nlp,5,7,2,0,"[""Neural Networks"", ""Python""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01647,Senior Data Scientist Guidewire Analytics,2,2,1,1,"[""Statistics""]","[""SQL""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01669,Principal Data Scientist,5,3,0,2,[],"[""Statistics"", ""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01759,Senior Data Scientist Machine Learning Platform,4,4,1,1,"[""SQL""]","[""TensorFlow""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01896,Advanced Analytics Ai Ml Data Science Technical Manager,5,3,0,2,[],"[""SQL"", ""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01987,Senior Data Scientist Words With Friends,7,5,0,2,[],"[""AWS"", ""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02014,Senior Data Scientist,5,5,1,1,"[""SQL""]","[""statistical modeling""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02025,Senior Data Scientist,6,4,0,2,[],"[""AWS"", ""Spark""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02030,Data Scientist Population Health,3,1,0,2,[],"[""Data Science"", ""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02039,Senior Data Scientist,6,6,1,1,"[""Git""]","[""Data Analysis""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02096,Data Scientist,6,6,1,1,"[""Deep Learning""]","[""PyTorch""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02103,Staff Data Scientist,6,4,0,2,[],"[""data mining"", ""statistical modeling""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02145,Senior Data Scientist Enterprise Marketing,5,3,0,2,[],"[""Machine Learning"", ""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02209,Data Scientist Client Insights,0,2,2,0,"[""Python"", ""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02219,Data Scientist Ii Bank,8,10,2,0,"[""data mining"", ""statistical analysis""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02264,Senior Data Scientist,1,3,2,0,"[""Python"", ""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02295,Director Of Data Science Money,4,2,0,2,[],"[""Spark"", ""TensorFlow""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02299,Sr Data Scientist Merchandise,7,7,1,1,"[""Scala""]","[""Spark""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02378,Data Scientist,6,6,1,1,"[""NLP""]","[""Natural Language Processing""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02396,Lead Data Science Analyst,3,5,2,0,"[""Data Analysis"", ""Statistics""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02399,Data Science Manager,4,2,0,2,[],"[""Scala"", ""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02402,Data Scientist Senior Or Lead,6,4,0,2,[],"[""Hadoop"", ""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02481,Senior Data Scientist Product Analytics,3,5,2,0,"[""Spark"", ""statistical analysis""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02488,Data Scientist,3,5,2,0,"[""Data Analysis"", ""Statistics""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02517,Senior Data Scientist Analytics,5,3,0,2,[],"[""Data Analysis"", ""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02603,Staff Data Scientist Experimentation,4,4,1,1,"[""Snowflake""]","[""Data Science""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02645,Data Scientist Product Analytics,3,5,2,0,"[""Spark"", ""statistical analysis""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02653,Senior Genomics Data Scientist,4,4,1,1,"[""AWS""]","[""Machine Learning""]",MIXED_ERRORS,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02682,Assistant Director Data Science,4,2,0,2,[],"[""Deep Learning"", ""Python""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02716,Data Scientist,3,5,2,0,"[""Data Analysis"", ""Statistics""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02966,Information Technology Specialist,2,0,0,2,[],"[""Python"", ""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00003,Staff Data Scientist,3,4,1,0,"[""Data Science""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00017,Data Scientist,3,4,1,0,"[""Machine Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00020,Research Scientist Responsible Ai,3,4,1,0,"[""PyTorch""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00023,Data Scientist Product,4,5,1,0,"[""AWS""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00074,Senior Healthcare Analytics And Research Consultant,3,2,0,1,[],"[""data mining""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00187,Senior Data Scientist,4,3,0,1,[],"[""Spark""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00202,Data Analyst Scientist Philanthropy,4,5,1,0,"[""Data Analysis""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00203,Data Scientist Product Analytics,5,6,1,0,"[""Data Science""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00245,Head Of Operations Analytics,2,3,1,0,"[""Data Science""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00249,Senior Data Scientist Product,3,4,1,0,"[""Tableau""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00281,Data Scientist Lead,7,8,1,0,"[""Computer Vision""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00284,Analytics Research Manager Heor,1,2,1,0,"[""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00301,Decision Science Analyst I Adobe Analytics Remote Work Available,2,3,1,0,"[""data mining""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00382,Data Scientist Analytics,2,3,1,0,"[""Data Science""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00420,Data Science Trainee,7,8,1,0,"[""AWS""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00433,Sr Operations Research Data Scientist,1,2,1,0,"[""Machine Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00436,Data Scientist Promotion Strategy,2,3,1,0,"[""Python""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00443,Principal Data Scientist,5,4,0,1,[],"[""AWS""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00481,Data Scientist Ii Marketing Science Specialist,4,3,0,1,[],"[""NLP""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00486,Data Scientist Lead Computer Vision Remote Work Available,7,8,1,0,"[""Neural Networks""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00522,Data Scientist Sr People Analytics,8,7,0,1,[],"[""Spark""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00526,Senior Data Scientist,7,6,0,1,[],"[""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00614,Data Scientist Causality,1,2,1,0,"[""Python""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00633,Senior Data Scientist,4,3,0,1,[],"[""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00634,Data Scientist,4,3,0,1,[],"[""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00659,Senior Principal Data Scientist,1,2,1,0,"[""Statistics""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00662,Senior Data Scientist,5,4,0,1,[],"[""statistical analysis""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00718,Data Scientist,7,6,0,1,[],"[""AWS""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00735,Senior Data Scientist Growth Analytics,3,4,1,0,"[""Machine Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00760,Senior Data Scientist,5,6,1,0,"[""data mining""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00761,Sr Data Scientist,2,3,1,0,"[""Tableau""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00815,Data Scientist Invoices,4,5,1,0,"[""Statistics""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00817,Senior Data Scientist Automation,4,5,1,0,"[""Statistics""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00824,Principal Data Scientist Member Experience,3,4,1,0,"[""statistical analysis""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00842,Director Of Data Science Analytics,5,4,0,1,[],"[""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00851,Senior Data Scientist,4,5,1,0,"[""Machine Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00852,Senior Data Scientist,4,3,0,1,[],"[""AWS""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00865,Senior Data Scientist Inference Estimation,3,4,1,0,"[""Machine Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00871,Data Scientist,5,4,0,1,[],"[""Data Analysis""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00897,Bi Engineer Fraud Detection,6,5,0,1,[],"[""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00909,Senior Data Scientist,3,4,1,0,"[""Python""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00933,Senior Data Scientist,5,4,0,1,[],"[""Snowflake""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00936,Data Scientist,4,5,1,0,"[""NLP""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00945,Data Scientist Us Design,3,2,0,1,[],"[""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00949,Data Scientist Intern,2,1,0,1,[],"[""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00979,Sr Product Data Scientist,6,7,1,0,"[""statistical analysis""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00989,Staff Data Scientist New Initiatives,3,4,1,0,"[""Machine Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01003,Data Science Manager Anti Money Laundering,8,7,0,1,[],"[""Snowflake""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01011,Staff Data Scientist Sustainability,4,3,0,1,[],"[""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01132,Data Science Contractor,6,7,1,0,"[""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01134,Senior Data Scientist Marketing,5,4,0,1,[],"[""Snowflake""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01139,Principal Data Scientist,7,8,1,0,"[""Data Analysis""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01142,Senior Data Scientist Inference Estimation,3,4,1,0,"[""Machine Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01178,Senior Product Manager Data Science,4,3,0,1,[],"[""NLP""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01203,Data Scientist,3,2,0,1,[],"[""Machine Learning""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01216,Principal Data Scientist Strategic Operations,3,4,1,0,"[""Python""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01244,Senior Data Scientist,6,5,0,1,[],"[""AWS""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01274,Principal Data Scientist I,6,5,0,1,[],"[""Data Science""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01311,Senior Product Data Scientist,3,4,1,0,"[""Tableau""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01333,Ai Ml Health Data Scientist Senior Consultant,5,4,0,1,[],"[""statistical analysis""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01357,Research Scientist Wgu Academy,3,2,0,1,[],"[""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01369,Sr Data Scientist,2,1,0,1,[],"[""Data Analysis""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01390,Director Data Science,3,4,1,0,"[""Statistics""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01419,Lead Data Scientist Healthcare Product Innovation Mlops,3,4,1,0,"[""Machine Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01430,Staff Data Scientist Safety Insights,4,3,0,1,[],"[""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01490,Senior Data Scientist Commerce Platform,4,3,0,1,[],"[""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01515,Data Scientist Measurement,4,3,0,1,[],"[""Python""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01529,Data Scientist,4,5,1,0,"[""Statistics""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01558,Data Science Summer Intern,4,3,0,1,[],"[""Python""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01575,Director Of User And Safety Data Science,3,2,0,1,[],"[""Data Science""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01581,Sr Data Scientist,4,3,0,1,[],"[""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01705,Staff Data Scientist,5,6,1,0,"[""Hadoop""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01763,Senior Manager Data Analytics,2,3,1,0,"[""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01805,Data Scientist,5,6,1,0,"[""Data Analysis""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01814,Senior Data Scientist,5,6,1,0,"[""Data Analysis""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01816,Data Scientist I,5,6,1,0,"[""Data Analysis""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01866,Senior Applied Scientist,8,9,1,0,"[""Scala""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01869,Data Scientist Marketing,5,6,1,0,"[""Natural Language Processing""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01890,Data Scientist,2,3,1,0,"[""Data Science""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01894,Junior Data Scientist Research Network,5,6,1,0,"[""Deep Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01923,Sr Data Scientist Capital Modeling,1,2,1,0,"[""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01960,Ab Testing Data Scientist,4,3,0,1,[],"[""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01964,Director Of Biomedical Data Science,4,3,0,1,[],"[""statistical analysis""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01979,Sr Manager Data Science External Data Intelligence,6,7,1,0,"[""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01992,Staff Data Scientist,5,4,0,1,[],"[""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01993,Data Scientist,5,4,0,1,[],"[""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02001,Senior Data Scientist Growth,3,4,1,0,"[""Tableau""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02046,Senior Data Scientist Finance Data,3,4,1,0,"[""Tableau""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02054,Manager Data Science,6,5,0,1,[],"[""statistical analysis""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02076,Senior Data Scientist Risk Credit,7,6,0,1,[],"[""TensorFlow""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02120,Sr Data Scientist,1,0,0,1,[],"[""statistical modeling""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02147,Senior Data Scientist Product Intelligence,3,2,0,1,[],"[""Data Science""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02180,Data Scientist Product Analytics,3,4,1,0,"[""Tableau""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02191,Global Senior Data Scientist,4,3,0,1,[],"[""data mining""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02275,Staff Data Scientist Revenue Cycle,5,4,0,1,[],"[""Data Analysis""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02277,Sr Bioinformatics Scientist,2,1,0,1,[],"[""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02280,Lead Biostatistician Data Scientist,2,3,1,0,"[""SQL""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02339,Manager Data Scientist Apollo Team,7,8,1,0,"[""statistical modeling""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02382,Risk Portfolio Modeling Analytics,3,2,0,1,[],"[""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02383,Data Scientist,6,5,0,1,[],"[""Deep Learning""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02384,Data Scientist,6,7,1,0,"[""Natural Language Processing""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02404,Data Scientist All Levels,5,4,0,1,[],"[""statistical modeling""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02471,Research Scientist All Levels,4,5,1,0,"[""Data Science""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02497,Data Scientist,4,5,1,0,"[""Statistics""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02508,Data Scientist,4,3,0,1,[],"[""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02519,Data Scientist Podcast Monetization,7,6,0,1,[],"[""Machine Learning""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02524,Data Scientist,4,3,0,1,[],"[""Git""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02560,Data Science Manager,5,4,0,1,[],"[""Spark""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02582,Principal Data Scientist Nlp,6,7,1,0,"[""NLP""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02606,Data Science Manager,5,4,0,1,[],"[""Tableau""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02623,Sr Data Scientist Ads Marketplace Analytics,5,4,0,1,[],"[""Machine Learning""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02631,Senior Manager Data Science,6,7,1,0,"[""Deep Learning""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02651,Data Science Manager Personal Banking,4,3,0,1,[],"[""Machine Learning""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02657,Sr Data Scientist,4,3,0,1,[],"[""Statistics""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02740,Data Scientist,5,6,1,0,"[""Data Analysis""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02773,Senior Data Scientist Customer Analytics,3,2,0,1,[],"[""Data Science""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02799,Data Scientist Ai Ml,8,7,0,1,[],"[""Computer Vision""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02842,Senior Information Technology Auditor,1,0,0,1,[],"[""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02863,Hybrid - Data & Analytics Manager (Information Technology Manager 1),2,1,0,1,[],"[""SQL""]",UNDER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02879,Director of Information Technology,0,1,1,0,"[""AWS""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02923,Information Technology Specialist,0,1,1,0,"[""Snowflake""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02993,Information Technology Specialist 2 (NY HELPs) - 2921,0,1,1,0,"[""JAVA""]",[],OVER_PREDICTION,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00007,Sr Data Scientist Search,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00040,Senior Product Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00048,Senior Full Stack Data Scientist,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00081,Lead Data Scientist Product Growth,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00165,Senior Climate Data Scientist,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00172,Data Scientist,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00205,Senior Data Scientist,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00220,Senior Data Scientist Modeler Cyber Risk Analytics Us Remote Option,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00264,Actuarial Analyst,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00283,Data Scientist Europe,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00286,Ai Ml Lead,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00291,Data Scientist,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00296,Senior Nlp Data Scientist,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00333,Data Scientist Computer Vision,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00357,Senior Data Scientist Shop Europe,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00379,Senior Data Scientist Customer Analytics,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00408,Senior Data Scientist,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00418,Data Scientist Consultant,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00445,Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00448,Senior Data Scientist,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00450,Senior Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00469,Staff Data Scientist Expansion Slack,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00471,Data Scientist Ii Algorithmic Justice Specialist,1,1,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00496,Senior Manager Data Science,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00501,Lead Data Scientist,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00542,Regular Data Scientist Analytics Market Optimization,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00684,Manager Of Analytics And Data Science,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00722,Lead Data Scientist,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00726,Senior Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00745,Manager Data Science,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00768,Staff Data Scientist,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00769,Senior Data Scientist,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00791,Principal Data Science,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00792,Lead Data Science Analyst,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00809,Research Scientist,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00899,Data Scientist Statistician,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00903,Data Scientist Finance,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00934,Data Science Manager Demand Forecasting,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00938,Data Scientist,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00954,Data Scientist Lead,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00964,Data Scientist Ii,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00969,Lead Data Scientist Dl Ai Modeling Forecasting Canada,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-00975,Senior Data Scientist,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01006,Data Scientist Healthcare,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01017,Sr Product Manager Data Science And Machine Learning,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01021,Data Scientist,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01073,Lead Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01077,Sr Auto Data Scientist Pricing R D,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01087,Principal Data Scientist Customer Analytics,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01094,Senior Data Scientist Ads Sales,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01099,Senior Data Scientist,1,1,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01110,Data Scientist,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01140,Data Scientist Growth,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01160,Data Scientist,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01183,Data Science Manager Data Science,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01195,Senior Data Scientist,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01224,Mid Level Data Scientist Financial Services,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01229,Data Scientist Usa,1,1,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01270,Data Scientist,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01276,Data Science Intern,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01297,Senior Manager Of Data Science,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01316,Sr Data Scientist Product Analyst Contractor,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01358,Director Data Science Pl Us Auto Pricing Design,1,1,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01368,Sr Data Scientist,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01375,Data Scientist Intern,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01395,Data Scientist Auto Finance,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01412,Senior Data Scientist Data Products,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01417,Principal Data Scientist Ml,11,11,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01433,Senior Data Scientist,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01437,Senior Data Scientist Feeds And Discover Analytics,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01455,Staff Data Scientist,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01459,Senior Data Scientist Product Platform,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01532,Head Of Attribution Science,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01551,Senior Data Scientist,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01567,Data Scientist I Product Analytics,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01596,Product Scientist,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01624,Arity Data Scientist Expert Ml Researcher,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01626,Senior Data Scientist,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01640,Senior Data Scientist Risk,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01645,Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01652,Senior Data Scientist Retailer,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01671,Senior Forecast Modeling Manager,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01707,Senior Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01724,Machine Learning Scientist,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01773,Senior Machine Learning Researcher For Copilot,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01794,Principal Data Scientist,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01797,Predictive Modeling Analyst Auto R D,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01798,Data Scientist Manager Pricing R D Auto,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01812,Data Scientist Ii Dialogue Management,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01850,Data Scientist,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01863,Sr Data Science Manager Core Data Science Build,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01906,Lead Data Scientist Zynga Games,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01914,Data Science Manager Iap Roas Pod,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01928,Senior Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01929,Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01931,Data Scientist,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01940,Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01948,Senior Data Scientist Product Analytics,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01988,Lead Data Scientist Supply Chain Us,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-01997,Senior Data Scientist Creator Promotion,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02003,Senior Data Scientist,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02004,Senior Data Scientist Analytics Marketing,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02012,Data Scientist,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02097,Principal Data Scientist Machine Learning,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02122,Sr Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02162,Principal Research Scientist,7,7,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02166,Lead Staff Data Scientist,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02172,Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02244,Group Manager Analytics And Data Science Pdt,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02317,Data Scientist,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02370,Senior Machine Learning Modeller,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02398,Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02410,Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02415,Data Scientist,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02416,Principal Data Scientist Developer Productivity,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02441,Manager Data Science Go To Market,1,1,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02448,Data Scientist,8,8,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02464,Senior Data Scientist Product Analytics Belfast Uk Or Us,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02480,Senior Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02489,Data Science Manager,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02495,Senior Data Scientist Ads Marketplace Analytics,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02510,Director Research Science,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02537,Senior Data Scientist Talent,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02559,Senior Data Science Manager Commercial,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02580,Staff Data Scientist,2,2,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02596,Associate Data Scientist,5,5,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02625,Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02660,Senior Data Scientist,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02668,Data Science Intern Product Analytics Search Browse,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02758,Data Science Manager,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02764,Senior Data Scientist Square Conversations,6,6,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02805,Senior Data Scientist International Growth,4,4,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02811,Lead Data Scientist,3,3,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02825,ServiceNow - Information Technology Manager,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02831,"Senior Project Manager, Information Technology PMO",0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02836,Information Technology Help Desk,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02838,Information Technology Assistant,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02845,Information Technology Business Partner,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02846,Information Technology Project Coordinator,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02848,Information Technology Support Specialist,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02857,Information Technology Epic Beaker Application Analyst 2,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02864,Information Technology Risk Manager,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02866,Information Technology Support Specialist,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02888,Information Technology - Data Management Specialist,1,1,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02908,Information Technology Business Consultant,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02917,Senior Information Technology Auditor,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02921,Information Technology Support Analyst III,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02931,Information Technology Manager,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02934,Information Technology Help Desk Technician,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02935,Information Technology Generalist 1,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02937,Information Technology Project Manager,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02943,Information Technology System Administrator,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02957,Information Technology Network Engineer,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02958,Information Technology Project Manager,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02963,Information Technology Program Manager,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02964,Information Technology Security Administrator,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02973,"2024 Summer - Information Technology (IT) Internship - St. Petersburg, FL",0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02983,Information Technology Support Specialist,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-02989,"Director, Information Technology - Washington DC",0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-03002,Information Technology Support Technician,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-03011,Information Technology Manager,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-03026,Information Technology Support Specialist,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-03027,Information Technology Project Manager,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-03031,Information Technology Consultant,0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED
+keerthanshetty-03044,Information Technology Specialist (Policy and Planning) (Direct Hire),0,0,0,0,[],[],EXACT_MATCH,WEAK_SUPERVISION_NOT_HUMAN_VERIFIED

@@ -1,0 +1,126 @@
+{
+  "phase": "6.12",
+  "status": "AUTOMATED_WEAK_SUPERVISION_DATASET_GENERATED",
+  "dataset_name": "THRIVYA JD skill multi-source weak-supervision consensus dataset",
+  "label_type": "WEAK_SUPERVISION_CONSENSUS; NOT HUMAN_VERIFIED_GROUND_TRUTH",
+  "source_dataset_manifest": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\data\\processed\\phase6_8_jd_skill_dataset_silver\\dataset_manifest.json",
+  "source_dataset_manifest_sha256": "b6965a7bb5bd29ad027e392c00a5ba78ba04746f0d6421d1ebaa7f2ac47be3df",
+  "source_test_and_train_data_are_preserved": true,
+  "record_count": 3050,
+  "split_counts": {
+    "train": {
+      "record_count": 2135,
+      "records_with_consensus_labels": 2073,
+      "records_without_consensus_labels": 62,
+      "accepted_label_mentions": 20979,
+      "mean_labels_per_record": 9.8262
+    },
+    "validation": {
+      "record_count": 458,
+      "records_with_consensus_labels": 444,
+      "records_without_consensus_labels": 14,
+      "accepted_label_mentions": 4502,
+      "mean_labels_per_record": 9.8297
+    },
+    "test": {
+      "record_count": 457,
+      "records_with_consensus_labels": 445,
+      "records_without_consensus_labels": 12,
+      "accepted_label_mentions": 4427,
+      "mean_labels_per_record": 9.6871
+    }
+  },
+  "source_files": {
+    "phase6_8_dataset_dir": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\data\\processed\\phase6_8_jd_skill_dataset_silver",
+    "esco_skills": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\data\\processed\\esco_skills.csv",
+    "esco_sha256": "47d13504d20377c0e11d21e0bea006960e0ad1725c4364a427d3dea824bf2b99",
+    "jobspiq_skill_demand": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\data\\processed\\jobspiq_skill_demand.csv",
+    "jobspiq_sha256": "b1c6dfb00ce1b93d47ace61ba8ff7bdd1476ca5e888be952dfd24a11a395d22a"
+  },
+  "algorithm": {
+    "type": "deterministic multi-source weak-supervision weighted voting",
+    "labeling_functions": {
+      "source_silver": "Original KeerthanShetty generated skill label",
+      "esco_phrase": "Exact normalized phrase evidence from ESCO canonical labels and aliases appearing in JD text",
+      "jobspiq_phrase": "Exact normalized Jobspiq skill phrase appearing in JD text"
+    },
+    "weights": {
+      "source_silver": 0.4,
+      "esco_phrase": 0.35,
+      "jobspiq_phrase": 0.25
+    },
+    "minimum_distinct_labeling_functions": 2,
+    "minimum_weighted_vote_score": 0.6,
+    "matching": "Exact phrase match after case folding and punctuation/whitespace normalization; no fuzzy or semantic matching",
+    "short_phrase_policy": "Phrases shorter than two normalized characters are excluded to reduce incidental matches",
+    "threshold_rationale": "Require at least two distinct sources and weighted support >= configured threshold; no single source can independently create a retained label."
+  },
+  "quality_metrics": {
+    "records_with_consensus_labels": 2962,
+    "record_coverage": 0.971148,
+    "records_without_consensus_labels": 88,
+    "candidate_label_mentions": 176433,
+    "accepted_consensus_label_mentions": 29908,
+    "candidate_acceptance_rate": 0.169515,
+    "unique_consensus_labels": 483,
+    "mean_consensus_labels_per_record": 9.8059,
+    "labeling_function_coverage": {
+      "source_silver": {
+        "weight": 0.4,
+        "records_with_any_label": 3050,
+        "record_coverage": 1.0,
+        "candidate_label_mentions": 33724
+      },
+      "esco_phrase": {
+        "weight": 0.35,
+        "records_with_any_label": 3049,
+        "record_coverage": 0.999672,
+        "candidate_label_mentions": 150149
+      },
+      "jobspiq_phrase": {
+        "weight": 0.25,
+        "records_with_any_label": 2838,
+        "record_coverage": 0.930492,
+        "candidate_label_mentions": 29249
+      }
+    },
+    "pairwise_label_agreement": {
+      "source_silver__esco_phrase": {
+        "shared_label_mentions": 10614,
+        "left_only_label_mentions": 23110,
+        "right_only_label_mentions": 139535,
+        "jaccard_label_agreement": 0.061261
+      },
+      "source_silver__jobspiq_phrase": {
+        "shared_label_mentions": 8120,
+        "left_only_label_mentions": 25604,
+        "right_only_label_mentions": 21129,
+        "jaccard_label_agreement": 0.148032
+      },
+      "esco_phrase__jobspiq_phrase": {
+        "shared_label_mentions": 24736,
+        "left_only_label_mentions": 125413,
+        "right_only_label_mentions": 4513,
+        "jaccard_label_agreement": 0.159936
+      }
+    }
+  },
+  "outputs": {
+    "dataset_dir": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\data\\processed\\phase6_12_jd_skill_dataset_weak_supervision",
+    "label_metrics_csv": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_12_weak_supervision_label_metrics.csv",
+    "quality_report_json": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_12_weak_supervision_quality.json"
+  },
+  "limitations": [
+    "This is automated weak supervision, not human ground truth.",
+    "The source silver labels are generated labels and may contain omissions or incorrect requirements.",
+    "Exact phrase presence does not prove a skill is mandatory; negation and contextual role semantics are not fully resolved.",
+    "ESCO and Jobspiq coverage is limited to exact mapped labels in the source skill vocabulary.",
+    "Metrics in this report describe coverage, consensus and agreement, not label precision or real-world extraction accuracy."
+  ],
+  "deployment": {
+    "model_trained": false,
+    "model_activated": false,
+    "database_modified": false,
+    "taxonomy_modified": false
+  }
+}

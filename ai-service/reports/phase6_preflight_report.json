@@ -1,0 +1,332 @@
+{
+  "report_name": "THRIVYA Phase 6 Data and Model Preflight",
+  "phase": "6.1",
+  "scope": "Read-only local dataset and baseline metadata audit",
+  "dataset_manifest_as_of": "2026-12-09",
+  "files": {
+    "resume_train": {
+      "path": "data/processed/c0ldsmi1e_train_cleaned.csv",
+      "exists": true,
+      "status": "PASS",
+      "rows": 2253,
+      "columns": [
+        "id",
+        "category",
+        "skills",
+        "education",
+        "experience",
+        "text",
+        "html"
+      ],
+      "missing_required_columns": [],
+      "sha256": "b36bfbea62ea9381890be6b53788d0519eded619af320d89422de6ef1c4d1136",
+      "duplicate_id": 0,
+      "empty_text": 0,
+      "duplicate_text": 0,
+      "category_count": 23,
+      "category_distribution": {
+        "ACCOUNTANT": 117,
+        "ADVOCATE": 57,
+        "AGRICULTURE": 62,
+        "APPAREL": 97,
+        "ARTS": 102,
+        "AUTOMOBILE": 36,
+        "AVIATION": 115,
+        "BANKING": 114,
+        "BPO": 21,
+        "BUSINESS-DEVELOPMENT": 118,
+        "CHEF": 114,
+        "CONSTRUCTION": 109,
+        "CONSULTANT": 115,
+        "DESIGNER": 105,
+        "DIGITAL-MEDIA": 93,
+        "ENGINEERING": 114,
+        "FINANCE": 117,
+        "FITNESS": 116,
+        "HEALTHCARE": 115,
+        "HR": 110,
+        "INFORMATION-TECHNOLOGY": 82,
+        "PUBLIC-RELATIONS": 110,
+        "SALES": 114
+      }
+    },
+    "resume_eval": {
+      "path": "data/raw/c0ldsmi1e/eval.csv",
+      "exists": true,
+      "status": "PASS",
+      "rows": 200,
+      "columns": [
+        "id",
+        "category",
+        "skills",
+        "education",
+        "experience",
+        "text",
+        "html"
+      ],
+      "missing_required_columns": [],
+      "sha256": "446561e1e8470835038d2df26786bb2bf8451c6c3170c31677342d4b68281ee3",
+      "duplicate_id": 0,
+      "empty_text": 0,
+      "duplicate_text": 0,
+      "category_count": 3,
+      "category_distribution": {
+        "ADVOCATE": 61,
+        "INFORMATION-TECHNOLOGY": 37,
+        "TEACHER": 102
+      }
+    },
+    "essential_crosswalk": {
+      "path": "data/processed/essential_skill_crosswalk.csv",
+      "exists": true,
+      "status": "PASS",
+      "rows": 10,
+      "columns": [
+        "onet_skill",
+        "onet_skill_key",
+        "onet_element_ids",
+        "skill_group",
+        "source",
+        "canonical_skill",
+        "esco_uri",
+        "aliases",
+        "esco_skill_type",
+        "esco_reuse_level",
+        "mapping_method",
+        "match_score",
+        "review_status",
+        "dataset_version",
+        "technology_key",
+        "auto_review_status",
+        "auto_review_reason",
+        "auto_review_confidence"
+      ],
+      "missing_required_columns": [],
+      "sha256": "1d6cbe1cfde78d6c16d4443bd0a69838f6c258f09cd259d0ed783b960b37664d",
+      "duplicate_onet_skill_key": 0,
+      "review_status_counts": {
+        "APPROVED": 1,
+        "PENDING": 3,
+        "UNMATCHED": 6
+      }
+    },
+    "software_crosswalk": {
+      "path": "data/processed/software_skill_crosswalk.csv",
+      "exists": true,
+      "status": "PASS",
+      "rows": 8753,
+      "columns": [
+        "onet_skill",
+        "onet_skill_key",
+        "onet_element_ids",
+        "skill_group",
+        "source",
+        "canonical_skill",
+        "esco_uri",
+        "aliases",
+        "esco_skill_type",
+        "esco_reuse_level",
+        "mapping_method",
+        "match_score",
+        "review_status",
+        "dataset_version",
+        "technology_key",
+        "auto_review_status",
+        "auto_review_reason",
+        "auto_review_confidence"
+      ],
+      "missing_required_columns": [],
+      "sha256": "7dcd30dff7f581b957e24d6e8b659bc67af744d16b5238c9cba5f4a4f7e22d42",
+      "duplicate_onet_skill_key": 0,
+      "review_status_counts": {
+        "APPROVED": 56,
+        "PENDING": 81,
+        "UNMATCHED": 8616
+      }
+    },
+    "essential_relationships": {
+      "path": "data/processed/essential_skill_relationships.csv",
+      "exists": true,
+      "status": "PASS",
+      "rows": 9100,
+      "columns": [
+        "onet_soc_code",
+        "occupation_title",
+        "element_id",
+        "skill_label",
+        "Data Value",
+        "Scale Name",
+        "Date",
+        "source",
+        "skill_group",
+        "Hot Technology",
+        "In Demand",
+        "onet_skill_key",
+        "canonical_skill",
+        "esco_uri",
+        "aliases",
+        "esco_skill_type",
+        "esco_reuse_level",
+        "mapping_method",
+        "match_score",
+        "dataset_version",
+        "technology_key",
+        "review_status",
+        "auto_review_status",
+        "auto_review_reason",
+        "auto_review_confidence"
+      ],
+      "missing_required_columns": [],
+      "sha256": "bbe491024cfc1dd33ddd8b086d940d00491b3beb9ccd8ee23f6aae069bc233ec",
+      "review_status_counts": {
+        "APPROVED": 910,
+        "PENDING": 2730,
+        "UNMATCHED": 5460
+      }
+    },
+    "software_relationships": {
+      "path": "data/processed/software_skill_relationships.csv",
+      "exists": true,
+      "status": "PASS",
+      "rows": 31821,
+      "columns": [
+        "onet_soc_code",
+        "occupation_title",
+        "element_id",
+        "skill_label",
+        "Data Value",
+        "Scale Name",
+        "Date",
+        "source",
+        "skill_group",
+        "Hot Technology",
+        "In Demand",
+        "onet_skill_key",
+        "canonical_skill",
+        "esco_uri",
+        "aliases",
+        "esco_skill_type",
+        "esco_reuse_level",
+        "mapping_method",
+        "match_score",
+        "dataset_version",
+        "technology_key",
+        "review_status",
+        "auto_review_status",
+        "auto_review_reason",
+        "auto_review_confidence"
+      ],
+      "missing_required_columns": [],
+      "sha256": "b4b8ce3dc38fbcf3c044cbcaa3ef16a0517eac24eea0aea8ac54cfb0b6e20d33",
+      "review_status_counts": {
+        "APPROVED": 2023,
+        "PENDING": 1674,
+        "UNMATCHED": 28124
+      }
+    },
+    "onet_occupations": {
+      "path": "data/processed/onet_occupations.csv",
+      "exists": true,
+      "status": "PASS",
+      "rows": 1016,
+      "columns": [
+        "onet_soc_code",
+        "occupation_title",
+        "Description"
+      ],
+      "missing_required_columns": [],
+      "sha256": "21faaed25d38c2cfdd3629ecf7c132f549c6334fc2bcac93c602a83eea968c81"
+    },
+    "esco_skills": {
+      "path": "data/processed/esco_skills.csv",
+      "exists": true,
+      "status": "PASS",
+      "rows": 13960,
+      "columns": [
+        "source_id",
+        "canonical_label",
+        "aliases",
+        "skillType",
+        "reuseLevel",
+        "status",
+        "source"
+      ],
+      "missing_required_columns": [],
+      "sha256": "47d13504d20377c0e11d21e0bea006960e0ad1725c4364a427d3dea824bf2b99"
+    },
+    "jobspiq_demand": {
+      "path": "data/processed/jobspiq_skill_demand.csv",
+      "exists": true,
+      "status": "PASS",
+      "rows": 76,
+      "columns": [
+        "rank",
+        "skill",
+        "active_jobs",
+        "share_of_tech_jobs_pct",
+        "page_url",
+        "as_of",
+        "window_days",
+        "attribution"
+      ],
+      "missing_required_columns": [],
+      "sha256": "b1c6dfb00ce1b93d47ace61ba8ff7bdd1476ca5e888be952dfd24a11a395d22a"
+    }
+  },
+  "resume_train_eval_split": {
+    "status": "REVIEW_REQUIRED",
+    "train_rows": 2253,
+    "evaluation_rows": 200,
+    "train_categories": 23,
+    "evaluation_categories": 3,
+    "evaluation_categories_not_seen_in_training": [
+      "TEACHER"
+    ],
+    "evaluation_rows_with_unseen_category": 102,
+    "exact_normalized_text_overlap": 0,
+    "id_overlap": 0,
+    "note": "A category absent from training cannot be treated as a normal closed-set classification test. Report those rows separately."
+  },
+  "job_description_dataset": {
+    "path": "data/processed/keerthanshetty_jd_examples.jsonl",
+    "exists": true,
+    "rows": 3050,
+    "malformed_json_lines": 0,
+    "rows_missing_required_fields": 0,
+    "required_fields": [
+      "title",
+      "job_description",
+      "required_skills_json"
+    ],
+    "status": "PASS",
+    "sha256": "f9fa6b7b9be3a83d22f9aa18f97e99b4da84b2127a14fe3c45ff207e96eb517e"
+  },
+  "existing_resume_classifier": {
+    "exists": true,
+    "task": "resume_category_classification",
+    "train_rows": 2253,
+    "train_class_count": 23,
+    "validation_accuracy": 0.6252771618625277,
+    "validation_macro_f1": 0.5774536137277142,
+    "validation_weighted_f1": 0.6101386631803721,
+    "provided_eval_rows": 200,
+    "provided_eval_unseen_category_rows": 102,
+    "provided_eval_unseen_categories": [
+      "TEACHER"
+    ],
+    "warning": "This model classifies resume categories only. It does not predict ATS scores, role fit, employability, or hiring outcomes. Evaluation categories absent from training cannot be reliably classified.",
+    "model_artifact_exists": true,
+    "model_artifact_sha256": "df1581fc5083b05e06cbdbe54164f0f1e15aea65ac4689a67adfafc8f36b5d10"
+  },
+  "findings": [
+    "Resume classifier evaluation contains category labels absent from training; report those rows separately or add a properly sourced training class.",
+    "essential_crosswalk still contains PENDING/UNMATCHED mappings; do not use these as approved canonical equivalences.",
+    "software_crosswalk still contains PENDING/UNMATCHED mappings; do not use these as approved canonical equivalences.",
+    "This audit is local-file-only. It does not verify PostgreSQL import counts, API integration, model approval, or production inference."
+  ],
+  "safety": {
+    "database_mutated": false,
+    "model_trained": false,
+    "model_activated": false
+  }
+}

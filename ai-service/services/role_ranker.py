@@ -227,9 +227,50 @@ def _requirement_output(row: dict) -> dict:
     }
 
 
+
+
+# Candidate strategy for Phase 5.5. Components are diagnostic percentages,
+# not probabilities. Missing catalogue groups are excluded and remaining
+# weights are renormalized for a fair comparison.
+COMPOSITE_RANK_WEIGHTS = {
+    "profile_skill_overlap_percent": 0.50,
+    "technology_coverage_percent": 0.35,
+    "essential_coverage_percent": 0.15,
+}
+
+
+def calculate_composite_rank_score(
+    profile_skill_overlap_percent: float | None,
+    technology_coverage_percent: float | None,
+    essential_coverage_percent: float | None,
+    ranking_weights: dict[str, float] | None = None,
+) -> float:
+    components = {
+        "profile_skill_overlap_percent": profile_skill_overlap_percent,
+        "technology_coverage_percent": technology_coverage_percent,
+        "essential_coverage_percent": essential_coverage_percent,
+    }
+    weights = ranking_weights or COMPOSITE_RANK_WEIGHTS
+    available_weight = sum(
+        weights[name]
+        for name, value in components.items()
+        if value is not None
+    )
+    if available_weight <= 0:
+        return 0.0
+
+    weighted_total = sum(
+        max(0.0, min(100.0, float(value))) * weights[name]
+        for name, value in components.items()
+        if value is not None
+    )
+    return round(weighted_total / available_weight, 2)
+
+
 def build_role_result(
     occupation_rows: list[dict],
     student_skill_keys: dict[str, str],
+    ranking_weights: dict[str, float] | None = None,
 ) -> dict:
     """Build an explainable role result with profile alignment and gap groups.
 
@@ -329,6 +370,9 @@ def build_role_result(
         # compatibility with clients that have not yet migrated.
         "profile_skill_overlap_percent": profile_alignment,
         "profile_alignment_percent": profile_alignment,
+        "composite_rank_score_percent": calculate_composite_rank_score(
+            profile_alignment, software_coverage, essential_coverage, ranking_weights
+        ),
         "input_skill_count": input_skill_count,
         "matched_input_skill_count": len(matched_input_skills),
         "confirmed_matched_input_skill_count": len(confirmed_input_skills),
@@ -358,6 +402,8 @@ def rank_roles(
     skills: list[str],
     limit: int = 5,
     onet_soc_codes: list[str] | None = None,
+    ranking_weights: dict[str, float] | None = None,
+    ranking_method: str | None = None,
 ) -> dict:
     dsn = get_database_dsn()
     dataset_version = get_latest_dataset_version()
@@ -377,18 +423,21 @@ def rank_roles(
     results = []
     matched_student_skills = set()
     for occupation_rows in grouped_roles.values():
-        result = build_role_result(occupation_rows, student_skill_keys)
+        result = build_role_result(occupation_rows, student_skill_keys, ranking_weights)
         if result["matched_requirement_count"] > 0:
             results.append(result)
             for item in result["matched_skills"]:
                 matched_student_skills.add(item["provided_skill"])
 
+    # Phase 5.5 candidate: rank by a weighted composite of three
+    # independently reported diagnostics. This is a deterministic ranking
+    # strategy, not a trained ML model or a probability of career suitability.
     results.sort(key=lambda item: (
+        -item["composite_rank_score_percent"],
         -item["profile_alignment_percent"],
         -(item["technology_coverage_percent"] or 0.0),
         -(item["essential_coverage_percent"] or 0.0),
-        -item["catalogue_overlap_score"],
-        item["role_title"],
+        item["role_title"].casefold(),
     ))
 
     unmatched_input_skills = [
@@ -398,17 +447,19 @@ def rank_roles(
 
     return {
         "dataset_version": dataset_version,
-        "ranking_method": "PROFILE_SKILL_OVERLAP_WITH_CATALOGUE_COVERAGE_TIEBREAK",
+        "ranking_method": ranking_method or "COMPOSITE_PROFILE_TECHNICAL_ESSENTIAL_50_35_15",
         "score_interpretation": (
-            "Profile skill overlap is the percentage of distinct active "
-            "profile skill labels that match non-provisional O*NET occupation "
-            "requirement labels. It describes label overlap with a broad "
-            "occupation catalogue; it is not a role-suitability score, hiring "
-            "probability, or verified proficiency score. Technology-key-only "
-            "matches are provisional and excluded. Technical and essential "
-            "occupation-catalogue coverage are separate diagnostics. Multiple "
-            "THRIVYA specializations may share one broad O*NET occupation."
+            "Profile skill overlap is the percentage of distinct active profile "
+            "skill labels that match non-provisional O*NET occupation requirement "
+            "labels. It describes label overlap with a broad occupation catalogue; "
+            "it is not a role-suitability score, hiring probability, or verified "
+            "proficiency score. Candidate ordering uses the configured ranking "
+            "weights returned with this result. If a coverage group is absent, "
+            "available component weights are renormalized. Technology-key-only "
+            "matches are provisional and excluded from confirmed coverage. "
+            "Multiple THRIVYA specializations may share one broad O*NET occupation."
         ),
+        "ranking_weights": ranking_weights or COMPOSITE_RANK_WEIGHTS,
         "occupation_filter": list(allowed_codes) if allowed_codes else None,
         "input_skill_count": len(skills),
         "matched_input_skill_count": len(skills) - len(unmatched_input_skills),

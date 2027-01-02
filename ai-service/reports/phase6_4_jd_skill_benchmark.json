@@ -1,0 +1,31 @@
+{
+  "report_name": "THRIVYA Phase 6.4 Human-Validated JD Skill Benchmark",
+  "phase": "6.4",
+  "scope": "Evaluation of approved human annotations; no model training or activation",
+  "annotation_audit": {
+    "total_annotation_rows": 100,
+    "review_status_counts": {
+      "TODO": 100
+    },
+    "approved_rows_usable": 0,
+    "validation_errors": []
+  },
+  "ground_truth_policy": "Only APPROVED rows with reviewer initials and valid human skill JSON are ground truth. TODO/REJECTED/NEEDS_REVIEW rows are excluded.",
+  "matching_policy": "Case-insensitive whitespace-normalized exact skill-name matching. Aliases and semantic synonyms are not merged automatically.",
+  "weak_label_baseline": {
+    "status": "WAITING_FOR_HUMAN_ANNOTATIONS"
+  },
+  "model_evaluation": {
+    "status": "NOT_RUN"
+  },
+  "safety": {
+    "database_mutated": false,
+    "model_artifacts_modified": false,
+    "model_trained": false,
+    "model_activated": false,
+    "taxonomy_mappings_changed": false
+  },
+  "prediction_input_audit": {
+    "status": "NOT_SUPPLIED"
+  }
+}

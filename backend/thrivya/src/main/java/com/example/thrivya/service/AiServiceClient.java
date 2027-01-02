@@ -17,18 +17,21 @@ import java.util.Map;
 public class AiServiceClient {
 
     private final RestClient client;
+    private final boolean experimentalJdSkillPreviewEnabled;
 
     public AiServiceClient(
             RestClient.Builder builder,
             @Value("${thrivya.ai.base-url:http://localhost:8000}") String baseUrl,
             @Value("${thrivya.ai.connect-timeout:3s}") Duration connectTimeout,
-            @Value("${thrivya.ai.read-timeout:20s}") Duration readTimeout
+            @Value("${thrivya.ai.read-timeout:20s}") Duration readTimeout,
+            @Value("${thrivya.ai.jd-skill-experimental-preview-enabled:false}") boolean experimentalJdSkillPreviewEnabled
     ) {
         SimpleClientHttpRequestFactory requestFactory =
                 new SimpleClientHttpRequestFactory();
         requestFactory.setConnectTimeout(connectTimeout);
         requestFactory.setReadTimeout(readTimeout);
 
+        this.experimentalJdSkillPreviewEnabled = experimentalJdSkillPreviewEnabled;
         this.client = builder
                 .baseUrl(baseUrl)
                 .requestFactory(requestFactory)
@@ -37,6 +40,10 @@ public class AiServiceClient {
 
     public Map health() {
         return client.get().uri("/v1/health").retrieve().body(Map.class);
+    }
+
+    public Map validateActiveModel(Map request) {
+        return client.post().uri("/v1/models/validate-active").body(request).retrieve().body(Map.class);
     }
 
     public Map normalizeSkills(Map request) {
@@ -64,6 +71,18 @@ public class AiServiceClient {
     public Map getMarketDemand(Map request) {
         return client.post()
                 .uri("/v1/market/skills-demand")
+                .body(request)
+                .retrieve()
+                .body(Map.class);
+    }
+
+    /** Developer-only preview; never use this output for candidate or hiring decisions. */
+    public Map previewExperimentalJdSkills(Map request) {
+        if (!experimentalJdSkillPreviewEnabled) {
+            throw new IllegalStateException("Experimental JD skill preview is disabled.");
+        }
+        return client.post()
+                .uri("/v1/jobs/skills/experimental-preview")
                 .body(request)
                 .retrieve()
                 .body(Map.class);

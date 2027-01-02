@@ -1,0 +1,25 @@
+﻿skill,test_support,phase6_9_true_positive,phase6_9_false_positive,phase6_9_false_negative,phase6_13_true_positive,phase6_13_false_positive,phase6_13_false_negative
+AWS,36,16,19,20,14,14,22
+Computer Vision,18,0,0,18,12,2,6
+Data Analysis,45,12,17,33,13,16,32
+data mining,21,0,0,21,13,20,8
+Data Science,325,47,1,278,309,20,16
+Deep Learning,64,13,11,51,48,15,16
+Git,16,6,2,10,7,1,9
+Hadoop,25,9,3,16,14,5,11
+JAVA,22,9,8,13,16,5,6
+Machine Learning,281,140,9,141,266,20,15
+Natural Language Processing,11,0,0,11,7,7,4
+Neural Networks,6,0,0,6,5,5,1
+NLP,40,12,7,28,27,6,13
+Python,346,329,32,17,330,26,16
+PyTorch,23,13,8,10,18,9,5
+Scala,23,12,7,11,16,5,7
+Snowflake,22,12,10,10,12,8,10
+Spark,46,29,13,17,25,9,21
+SQL,283,258,52,25,253,33,30
+statistical analysis,34,14,8,20,21,15,13
+statistical modeling,30,10,7,20,11,2,19
+Statistics,83,40,36,43,41,24,42
+Tableau,59,42,29,17,31,18,28
+TensorFlow,45,25,10,20,38,7,7

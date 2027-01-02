@@ -1,0 +1,11 @@
+{
+    "model_name":  "onet_weighted_role_ranker",
+    "ranking_method":  "TEST_WEIGHTED_RANKER",
+    "task":  "role_recommendation_relevance",
+    "ranking_weights":  {
+                            "technology_coverage_percent":  0.35,
+                            "essential_coverage_percent":  0.15,
+                            "profile_skill_overlap_percent":  0.5
+                        },
+    "model_version":  "phase57-test-v1"
+}

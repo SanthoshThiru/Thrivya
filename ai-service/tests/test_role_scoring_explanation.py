@@ -14,7 +14,10 @@ except ModuleNotFoundError:
     sys.modules["psycopg"] = psycopg_stub
     sys.modules["psycopg.rows"] = rows_stub
 
-from services.role_ranker import build_role_result
+from services.role_ranker import (
+    build_role_result,
+    calculate_composite_rank_score,
+)
 
 
 def requirement(
@@ -48,6 +51,19 @@ def requirement(
 
 
 class RoleScoringExplanationTests(unittest.TestCase):
+
+    def test_composite_rank_score_uses_50_35_15_weights(self):
+        score = calculate_composite_rank_score(40.0, 60.0, 80.0)
+        self.assertEqual(score, 53.0)
+
+    def test_composite_rank_score_renormalizes_when_group_is_missing(self):
+        score = calculate_composite_rank_score(40.0, 60.0, None)
+        self.assertEqual(score, 48.24)
+
+    def test_composite_rank_score_clamps_components_to_percentage_range(self):
+        score = calculate_composite_rank_score(120.0, -10.0, 50.0)
+        self.assertEqual(score, 57.5)
+
     def test_profile_alignment_excludes_provisional_technology_matches(self):
         rows = [
             requirement(1, "Java", "SOFTWARE_SKILL", hot=True, in_demand=True),
@@ -78,6 +94,7 @@ class RoleScoringExplanationTests(unittest.TestCase):
         self.assertEqual(result["provisional_matched_input_skill_count"], 1)
         self.assertEqual(result["profile_alignment_percent"], 33.33)
         self.assertEqual(result["profile_skill_overlap_percent"], 33.33)
+        self.assertIn("composite_rank_score_percent", result)
         self.assertEqual(result["confirmed_matched_input_skill_count"], 1)
         self.assertEqual(result["confirmed_matched_skills"], ["Java"])
         self.assertEqual(result["provisional_matched_skills"], ["Oracle Java"])

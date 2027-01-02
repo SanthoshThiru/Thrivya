@@ -1,0 +1,90 @@
+{
+  "phase": "6.10",
+  "status": "COMPARISON_COMPLETED_ON_SHARED_SILVER_TEST_SET",
+  "evaluation_basis": "weak/silver labels; NOT human-verified ground truth",
+  "interpretation_warning": "This comparison measures agreement with generated silver labels only. It does not establish human-ground-truth extraction accuracy, hiring prediction quality, or production readiness.",
+  "test_record_count": 457,
+  "shared_skill_vocabulary_count": 33,
+  "shared_skill_vocabulary": [
+    "A/B testing",
+    "Airflow",
+    "AWS",
+    "causal inference",
+    "data analysis",
+    "Data Science",
+    "Data visualization",
+    "Deep Learning",
+    "ETL",
+    "experimentation",
+    "Git",
+    "Hadoop",
+    "Hive",
+    "Java",
+    "Looker",
+    "machine learning",
+    "NLP",
+    "Pandas",
+    "predictive modeling",
+    "Python",
+    "PyTorch",
+    "R",
+    "SAS",
+    "Scala",
+    "scikit-learn",
+    "Snowflake",
+    "Spark",
+    "SQL",
+    "statistical analysis",
+    "Statistical Modeling",
+    "Statistics",
+    "Tableau",
+    "TensorFlow"
+  ],
+  "phase6_9_model_artifact": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\artifacts\\phase6_9_jd_skill_baseline.joblib",
+  "phase6_9_threshold": 0.4,
+  "comparison_design": {
+    "same_test_records": true,
+    "same_silver_label_targets": true,
+    "same_skill_vocabulary": true,
+    "esco_baseline": "Existing deterministic ESCO canonical-label/alias phrase extractor rerun on the Phase 6.8 test descriptions; exact alias-to-source-label mapping only.",
+    "supervised_model": "Phase 6.9 TF-IDF + One-vs-Rest SGDClassifier; predictions recomputed from the saved artifact using its validation-selected threshold (without demo fallback labels).",
+    "out_of_vocabulary_esco_candidates_excluded": true,
+    "label_case_normalization": "Case-insensitive exact label normalization is used for the shared comparison vocabulary to avoid duplicate labels that differ only by capitalization."
+  },
+  "metrics_against_silver_labels": {
+    "esco_exact_phrase_baseline": {
+      "micro_precision": 0.4446995790279372,
+      "micro_recall": 0.639515685195377,
+      "micro_f1": 0.5246049661399549,
+      "macro_precision": 0.2491703334833027,
+      "macro_recall": 0.4640670290184351,
+      "macro_f1": 0.30131570697876625,
+      "subset_accuracy": 0.08971553610503283
+    },
+    "phase6_9_supervised_model": {
+      "micro_precision": 0.7096412556053812,
+      "micro_recall": 0.6967528893780958,
+      "micro_f1": 0.7031380172174396,
+      "macro_precision": 0.5891433668702831,
+      "macro_recall": 0.5328986804259855,
+      "macro_f1": 0.5467833167549458,
+      "subset_accuracy": 0.19912472647702406
+    },
+    "supervised_minus_esco": {
+      "micro_precision": 0.26494167657744394,
+      "micro_recall": 0.057237204182718715,
+      "micro_f1": 0.17853305107748474,
+      "macro_precision": 0.3399730333869804,
+      "macro_recall": 0.06883165140755043,
+      "macro_f1": 0.2454676097761796,
+      "subset_accuracy": 0.10940919037199123
+    }
+  },
+  "per_label_error_analysis": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_10_per_label_error_analysis.csv",
+  "test_predictions_comparison": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_10_test_predictions_comparison.csv",
+  "deployment": {
+    "activated": false,
+    "database_modified": false,
+    "taxonomy_modified": false
+  }
+}

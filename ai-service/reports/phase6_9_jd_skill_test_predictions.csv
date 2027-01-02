@@ -1,0 +1,458 @@
+﻿record_id,title,source,silver_label_skills_in_model_vocabulary,predicted_skills,label_quality
+keerthanshetty-01669,Principal Data Scientist,nathansutton,"[""A/B testing"", ""Data visualization"", ""Python"", ""R"", ""SQL"", ""Statistics"", ""Tableau""]","[""A/B testing"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02963,Information Technology Program Manager,batuhanmtl,[],"[""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-01974,Data Scientist,nathansutton,"[""NLP"", ""Python"", ""R"", ""machine learning""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01812,Data Scientist Ii Dialogue Management,nathansutton,"[""Python""]","[""Deep Learning"", ""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-00684,Manager Of Analytics And Data Science,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00044,Lead Data Scientist,nathansutton,"[""AWS"", ""Hadoop"", ""Looker"", ""Pandas"", ""Python"", ""SQL"", ""Snowflake"", ""Spark"", ""Statistics"", ""Tableau""]","[""Data visualization"", ""Pandas"", ""Python"", ""R"", ""SQL"", ""Snowflake"", ""Spark"", ""Tableau"", ""pandas"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-01316,Sr Data Scientist Product Analyst Contractor,nathansutton,"[""A/B testing"", ""Data Science"", ""SQL""]","[""A/B testing"", ""SQL"", ""data science""]",WEAK_SILVER_LABEL
+keerthanshetty-02983,Information Technology Support Specialist,batuhanmtl,[],"[""AWS""]",WEAK_SILVER_LABEL
+keerthanshetty-00251,Senior Data Scientist Tx,nathansutton,"[""NLP"", ""Python"", ""R"", ""SQL""]","[""Data Science"", ""Data Visualization"", ""Machine Learning"", ""NLP"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02495,Senior Data Scientist Ads Marketplace Analytics,nathansutton,"[""A/B testing"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau"", ""experimentation""]","[""A/B testing"", ""Looker"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Tableau"", ""causal inference"", ""data visualization"", ""experimentation"", ""machine learning"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-02147,Senior Data Scientist Product Intelligence,nathansutton,"[""A/B testing"", ""Python"", ""SQL"", ""causal inference"", ""pandas"", ""scikit-learn""]","[""A/B testing"", ""Python"", ""SQL"", ""causal inference"", ""pandas"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-02039,Senior Data Scientist,nathansutton,"[""Python"", ""SQL"", ""data analysis"", ""data visualization"", ""pandas""]","[""Python"", ""SQL"", ""data visualization"", ""pandas""]",WEAK_SILVER_LABEL
+keerthanshetty-00484,Principal Data Scientist Marketing Algorithms,nathansutton,"[""Hadoop"", ""Python"", ""Spark"", ""machine learning""]","[""Hadoop"", ""Java"", ""Machine Learning"", ""Python"", ""R"", ""TensorFlow""]",WEAK_SILVER_LABEL
+keerthanshetty-02560,Data Science Manager,nathansutton,"[""Data Visualization"", ""Machine Learning"", ""Python"", ""Scala"", ""Spark""]","[""Data Science"", ""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-00068,Sr Data Scientist,nathansutton,"[""Data visualization"", ""Statistics""]","[""Python"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-01261,Senior Data Scientist Insights Udemy Business,nathansutton,"[""Airflow"", ""Data Visualization"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Spark""]","[""Deep Learning"", ""Python"", ""R"", ""SQL"", ""data visualization""]",WEAK_SILVER_LABEL
+keerthanshetty-00203,Data Scientist Product Analytics,nathansutton,"[""Python"", ""R"", ""SQL"", ""Scala"", ""Statistics""]","[""Python"", ""R"", ""SQL"", ""Scala"", ""data analysis"", ""experimentation"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02004,Senior Data Scientist Analytics Marketing,nathansutton,"[""Looker"", ""SQL"", ""Tableau""]","[""A/B testing"", ""ETL"", ""Looker"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02888,Information Technology - Data Management Specialist,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-01430,Staff Data Scientist Safety Insights,nathansutton,"[""Python"", ""R"", ""SQL"", ""Statistics""]","[""Python"", ""R"", ""SQL"", ""Statistical Analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-00760,Senior Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""machine learning""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00278,Data Scientist Statistics Usa,nathansutton,"[""AWS"", ""Data Analysis"", ""Data Visualization"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Statistical Modeling"", ""Tableau""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00200,Operational Data Scientist,nathansutton,"[""Hadoop"", ""Python""]","[""Machine Learning"", ""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-00624,Financial Data Scientist Systems And Automation,nathansutton,"[""Hadoop"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Snowflake""]","[""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Snowflake"", ""Spark"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02989,"Director, Information Technology - Washington DC",batuhanmtl,[],"[""Machine Learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01332,Data Scientist Analyst,nathansutton,"[""Git"", ""Java"", ""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00951,Data Scientist Senior Or Lead Neural Networks,nathansutton,"[""Hadoop"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Statistics""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00130,Senior Data Scientist Credit,nathansutton,"[""Pandas"", ""Python"", ""SQL""]","[""AWS"", ""Pandas"", ""Python"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01250,Senior Data Scientist,nathansutton,"[""AWS"", ""Git"", ""Python"", ""R"", ""SQL"", ""machine learning""]","[""AWS"", ""Machine Learning"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01270,Data Scientist,nathansutton,"[""Machine Learning"", ""Python"", ""statistics""]","[""Python"", ""machine learning"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02934,Information Technology Help Desk Technician,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-00761,Sr Data Scientist,nathansutton,"[""Looker"", ""SQL""]","[""Looker"", ""Python"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02037,Senior Data Scientist Product,nathansutton,"[""A/B testing"", ""AWS"", ""Git"", ""Python"", ""Snowflake""]","[""A/B testing"", ""Data Science"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02923,Information Technology Specialist,batuhanmtl,[],"[""Snowflake""]",WEAK_SILVER_LABEL
+keerthanshetty-00755,Hr Decision Science Analyst,nathansutton,"[""AWS"", ""Data visualization"", ""Python"", ""R"", ""SQL"", ""Statistics""]","[""AWS"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01099,Senior Data Scientist,nathansutton,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-00809,Research Scientist,nathansutton,"[""PyTorch"", ""Python"", ""TensorFlow""]","[""PyTorch"", ""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-02764,Senior Data Scientist Square Conversations,nathansutton,"[""A/B testing"", ""Python"", ""SQL"", ""machine learning"", ""statistical analysis""]","[""A/B testing"", ""Python"", ""SQL"", ""Statistical Analysis"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-02740,Data Scientist,nathansutton,"[""Python"", ""SQL"", ""causal inference"", ""statistical modeling""]","[""Data Analysis"", ""Machine Learning"", ""Python"", ""SQL"", ""Statistical Modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-02700,Growth Data Scientist,nathansutton,"[""Airflow"", ""Python"", ""R"", ""SQL"", ""Snowflake"", ""experimentation"", ""statistics""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00463,Principal Data Scientist Machine Learning,nathansutton,"[""ETL"", ""Machine Learning"", ""Python"", ""R"", ""Statistics""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00155,Data Scientist,nathansutton,"[""Hadoop"", ""Python"", ""R"", ""SQL""]","[""Machine Learning"", ""Python"", ""R"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01914,Data Science Manager Iap Roas Pod,nathansutton,"[""Data Science"", ""Machine Learning"", ""SQL"", ""Statistics""]","[""Data Science"", ""Machine Learning"", ""NLP"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01532,Head Of Attribution Science,nathansutton,"[""data science"", ""machine learning""]","[""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-02857,Information Technology Epic Beaker Application Analyst 2,batuhanmtl,[],"[""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00337,Data Scientist Personal Loan,nathansutton,"[""R"", ""SAS"", ""SQL"", ""Statistics""]","[""NLP"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01028,Artificial Intelligence Leader,nathansutton,"[""Deep Learning"", ""Machine Learning""]","[""Deep Learning"", ""Python"", ""TensorFlow""]",WEAK_SILVER_LABEL
+keerthanshetty-02096,Data Scientist,nathansutton,"[""Git"", ""Pandas"", ""PyTorch"", ""Python"", ""TensorFlow"", ""data science"", ""machine learning""]","[""Data Science"", ""Git"", ""Machine Learning"", ""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-00271,Associate Data Scientist,nathansutton,"[""SQL""]","[""AWS"", ""Pandas"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-00851,Senior Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Data Science"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Statistical Modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-02931,Information Technology Manager,batuhanmtl,[],"[""AWS""]",WEAK_SILVER_LABEL
+keerthanshetty-01503,Data Scientist Product,nathansutton,"[""Python"", ""R"", ""machine learning"", ""statistical modeling"", ""statistics""]","[""A/B testing"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00069,Data Scientist,nathansutton,"[""Data Visualization"", ""Statistics""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00633,Senior Data Scientist,nathansutton,"[""Python"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02537,Senior Data Scientist Talent,nathansutton,"[""Data Analysis"", ""Data Science"", ""Data Visualization"", ""Looker"", ""Machine Learning"", ""Python"", ""SQL"", ""Statistical Modeling"", ""Tableau""]","[""A/B testing"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02716,Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""Scala""]","[""Python"", ""R"", ""SQL"", ""Scala"", ""data analysis"", ""experimentation"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02122,Sr Data Scientist,nathansutton,"[""Python"", ""SQL"", ""data visualization""]","[""Python"", ""SQL"", ""data visualization""]",WEAK_SILVER_LABEL
+keerthanshetty-01551,Senior Data Scientist,nathansutton,"[""Deep Learning"", ""Machine Learning"", ""NLP"", ""PyTorch"", ""Python"", ""R"", ""Scala"", ""Statistical Modeling"", ""TensorFlow""]","[""Deep Learning"", ""Machine Learning"", ""NLP"", ""PyTorch"", ""Python"", ""R"", ""Scala"", ""Statistical Modeling"", ""TensorFlow""]",WEAK_SILVER_LABEL
+keerthanshetty-02497,Data Scientist,nathansutton,"[""Python"", ""SQL""]","[""Machine Learning"", ""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00449,Senior Data Scientist,nathansutton,"[""Data Science"", ""Machine Learning"", ""SQL"", ""Statistics""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01244,Senior Data Scientist,nathansutton,"[""AWS"", ""Deep Learning"", ""Machine Learning"", ""Python"", ""R"", ""SQL""]","[""Deep Learning"", ""Machine Learning"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02046,Senior Data Scientist Finance Data,nathansutton,"[""ETL"", ""Python"", ""SQL""]","[""ETL"", ""Looker"", ""Python"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01855,Senior Analyst Analytics And Data Science,nathansutton,"[""A/B testing"", ""Python"", ""SQL"", ""Tableau""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01530,Data Scientist Ii,nathansutton,"[""AWS"", ""ETL"", ""Hadoop"", ""Hive"", ""Python"", ""R"", ""SQL"", ""Scala"", ""Spark"", ""Tableau"", ""data visualization"", ""machine learning"", ""predictive modeling"", ""statistical analysis""]","[""Python"", ""R"", ""SAS"", ""SQL"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-02493,Staff Data Scientist,nathansutton,"[""Python"", ""SQL"", ""Spark"", ""TensorFlow""]","[""Python"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-02935,Information Technology Generalist 1,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-00017,Data Scientist,nathansutton,"[""Pandas"", ""Python""]","[""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-01351,Senior Data Scientist Machine Learning,nathansutton,"[""data analysis"", ""data science""]","[""Python"", ""SQL"", ""Tensorflow"", ""data visualization"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-02480,Senior Data Scientist,nathansutton,"[""Python"", ""SQL"", ""experimentation"", ""machine learning""]","[""Machine Learning"", ""Python"", ""experimentation"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01178,Senior Product Manager Data Science,nathansutton,"[""Data Science"", ""ETL"", ""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00782,Data Scientist,nathansutton,"[""data analysis"", ""data science"", ""machine learning"", ""statistical modeling""]","[""Data Analysis"", ""Machine Learning"", ""Python"", ""Statistical Modeling"", ""Statistics"", ""statistical modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-00990,Decision Scientist,nathansutton,"[""Data Analysis"", ""Data Visualization"", ""Python"", ""SQL"", ""Statistical Modeling""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00408,Senior Data Scientist,nathansutton,"[""Data Analysis"", ""Data Visualization"", ""Python"", ""R"", ""SQL"", ""Statistical Analysis""]","[""Data visualization"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02030,Data Scientist Population Health,nathansutton,"[""Python"", ""R"", ""SQL"", ""statistical modeling""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02464,Senior Data Scientist Product Analytics Belfast Uk Or Us,nathansutton,"[""Data Analysis"", ""Python"", ""SQL"", ""Statistics""]","[""Data Analysis"", ""Data Science"", ""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01204,Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""Spark"", ""Tableau""]","[""Python"", ""R"", ""SQL"", ""Tableau"", ""data visualization"", ""machine learning"", ""predictive modeling"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-00152,Senior Data Scientist,nathansutton,"[""Pandas"", ""Python"", ""SQL"", ""Tensorflow""]","[""Python"", ""SQL"", ""Tensorflow"", ""machine learning"", ""pandas""]",WEAK_SILVER_LABEL
+keerthanshetty-01390,Director Data Science,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL"", ""data visualization"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-03031,Information Technology Consultant,batuhanmtl,[],"[""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-00020,Research Scientist Responsible Ai,nathansutton,[],"[""Machine Learning"", ""NLP"", ""data science"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-00942,Senior Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""Snowflake"", ""Spark"", ""Tableau"", ""scikit-learn""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02846,Information Technology Project Coordinator,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-01195,Senior Data Scientist,nathansutton,"[""Deep Learning"", ""Machine Learning"", ""PyTorch"", ""Python"", ""SQL""]","[""Machine Learning"", ""PyTorch"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00494,Data Scientist,nathansutton,"[""NLP"", ""Python"", ""machine learning""]","[""Machine Learning"", ""NLP"", ""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00784,Data Scientist,nathansutton,"[""Python"", ""R"", ""machine learning"", ""statistics""]","[""Python"", ""R"", ""Statistics"", ""machine learning"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00162,Data Scientist Product Community Team,nathansutton,"[""A/B testing"", ""Python"", ""R"", ""SQL""]","[""A/B testing"", ""Hive"", ""Python"", ""R"", ""SQL"", ""Snowflake"", ""machine learning"", ""statistical modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-00369,Product Data Scientist,nathansutton,"[""A/B testing"", ""Python"", ""R"", ""SAS"", ""SQL"", ""Statistics""]","[""A/B testing"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02244,Group Manager Analytics And Data Science Pdt,nathansutton,"[""AWS"", ""Python"", ""R"", ""SQL""]","[""AWS"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00501,Lead Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""causal inference"", ""data visualization"", ""machine learning"", ""statistics""]","[""Data visualization"", ""R"", ""SQL"", ""causal inference"", ""data visualization"", ""machine learning"", ""predictive modeling"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00768,Staff Data Scientist,nathansutton,"[""Looker"", ""Python"", ""R"", ""SQL"", ""Spark"", ""Tableau""]","[""Looker"", ""Python"", ""R"", ""SQL"", ""Spark"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00115,Senior Data Scientist,nathansutton,"[""AWS"", ""Data Visualization"", ""Machine Learning"", ""Python"", ""SQL"", ""Tableau""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00095,Data Scientist Iii,nathansutton,"[""PyTorch"", ""Python"", ""Tensorflow""]","[""TensorFlow""]",WEAK_SILVER_LABEL
+keerthanshetty-00614,Data Scientist Causality,nathansutton,"[""causal inference"", ""data science""]","[""causal inference""]",WEAK_SILVER_LABEL
+keerthanshetty-00909,Senior Data Scientist,nathansutton,[],"[""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-02261,Data Scientist,nathansutton,"[""AWS"", ""Python"", ""R"", ""SQL"", ""Tableau""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00202,Data Analyst Scientist Philanthropy,nathansutton,"[""Data visualization"", ""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL"", ""causal inference"", ""data analysis"", ""data science"", ""data visualization""]",WEAK_SILVER_LABEL
+keerthanshetty-02838,Information Technology Assistant,batuhanmtl,[],"[""AWS""]",WEAK_SILVER_LABEL
+keerthanshetty-01890,Data Scientist,nathansutton,"[""Hadoop"", ""Python"", ""R"", ""SQL""]","[""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00481,Data Scientist Ii Marketing Science Specialist,nathansutton,"[""Python"", ""R"", ""SQL"", ""data visualization""]","[""Python"", ""R"", ""SQL"", ""data visualization""]",WEAK_SILVER_LABEL
+keerthanshetty-00074,Senior Healthcare Analytics And Research Consultant,nathansutton,"[""Data visualization"", ""Python"", ""R"", ""SAS"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02481,Senior Data Scientist Product Analytics,nathansutton,"[""Airflow"", ""ETL"", ""Python"", ""R"", ""SQL""]","[""Airflow"", ""ETL"", ""Hive"", ""Python"", ""R"", ""SQL"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-01475,Senior Data Scientist,nathansutton,"[""Java"", ""Python"", ""R"", ""SQL"", ""data analysis"", ""data visualization"", ""machine learning"", ""statistical modeling""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01958,Growth Scientist Woocommerce,nathansutton,"[""A/B testing"", ""Looker"", ""Python"", ""R"", ""SQL"", ""predictive modeling"", ""statistical modeling""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01763,Senior Manager Data Analytics,nathansutton,"[""Python"", ""R"", ""SQL"", ""Tableau""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00673,Applied Machine Learning Scientist,nathansutton,"[""Python"", ""Tensorflow""]","[""Python"", ""SQL"", ""Tensorflow""]",WEAK_SILVER_LABEL
+keerthanshetty-01333,Ai Ml Health Data Scientist Senior Consultant,nathansutton,"[""Python"", ""R"", ""SAS"", ""Tableau""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02836,Information Technology Help Desk,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-02559,Senior Data Science Manager Commercial,nathansutton,"[""Machine Learning"", ""Python"", ""SQL"", ""Spark""]","[""Python"", ""SQL"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-00154,Devrel Data Scientist,nathansutton,[],"[""Machine Learning"", ""PyTorch"", ""Python"", ""TensorFlow"", ""Tensorflow""]",WEAK_SILVER_LABEL
+keerthanshetty-02382,Risk Portfolio Modeling Analytics,nathansutton,"[""Data Visualization"", ""Python"", ""SQL"", ""Tableau""]","[""Data Science"", ""Python"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00296,Senior Nlp Data Scientist,nathansutton,"[""Data Visualization"", ""Pandas"", ""Python"", ""TensorFlow""]","[""Pandas"", ""Python"", ""TensorFlow"", ""Tensorflow""]",WEAK_SILVER_LABEL
+keerthanshetty-00936,Data Scientist,nathansutton,"[""Data Visualization"", ""ETL"", ""Looker"", ""Machine Learning"", ""Python"", ""SQL"", ""Statistical Modeling""]","[""ETL"", ""Python"", ""SQL"", ""Statistical Modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-00205,Senior Data Scientist,nathansutton,"[""Hive"", ""Python"", ""SQL"", ""Spark""]","[""Hive"", ""Python"", ""SQL"", ""Spark"", ""TensorFlow"", ""data science"", ""pandas"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-01794,Principal Data Scientist,nathansutton,"[""Python"", ""SQL"", ""TensorFlow"", ""machine learning"", ""pandas"", ""scikit-learn""]","[""Hive"", ""Python"", ""SQL"", ""Spark"", ""TensorFlow"", ""machine learning"", ""pandas"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-02162,Principal Research Scientist,nathansutton,"[""Deep Learning"", ""Machine Learning"", ""PyTorch"", ""Python"", ""R"", ""Tensorflow""]","[""Deep Learning"", ""Machine Learning"", ""PyTorch"", ""Python"", ""R"", ""TensorFlow"", ""Tensorflow""]",WEAK_SILVER_LABEL
+keerthanshetty-02643,Senior Data Scientist Alexa Marketing Science,nathansutton,"[""ETL"", ""Python"", ""R"", ""SAS"", ""SQL"", ""statistics""]","[""Machine Learning"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01979,Sr Manager Data Science External Data Intelligence,nathansutton,"[""AWS"", ""Python"", ""R"", ""Scala"", ""Spark"", ""machine learning""]","[""AWS"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Scala"", ""Spark"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-02012,Data Scientist,nathansutton,"[""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Statistics""]","[""Java"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Scala"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01626,Senior Data Scientist,nathansutton,"[""Pandas"", ""PyTorch"", ""Python"", ""SQL"", ""machine learning""]","[""Deep Learning"", ""Machine Learning"", ""Pandas"", ""PyTorch"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00791,Principal Data Science,nathansutton,"[""data science"", ""data visualization"", ""machine learning"", ""statistical analysis""]","[""Machine Learning"", ""Statistical Analysis"", ""data analysis"", ""data science"", ""machine learning"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-02645,Data Scientist Product Analytics,nathansutton,"[""Airflow"", ""ETL"", ""Python"", ""R"", ""SQL""]","[""Airflow"", ""ETL"", ""Hive"", ""Python"", ""R"", ""SQL"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-01529,Data Scientist,nathansutton,"[""Python"", ""R""]","[""Python"", ""R"", ""data analysis"", ""machine learning"", ""statistical modeling"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00842,Director Of Data Science Analytics,nathansutton,"[""Machine Learning"", ""Python"", ""SQL"", ""Statistics""]","[""Machine Learning"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00479,Data Scientist,nathansutton,"[""Python"", ""SQL"", ""data analysis"", ""data science"", ""machine learning"", ""statistics""]","[""Machine Learning"", ""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-00979,Sr Product Data Scientist,nathansutton,"[""Git"", ""Python"", ""R"", ""SQL"", ""causal inference"", ""statistical modeling""]","[""Git"", ""Python"", ""R"", ""SQL"", ""Statistical Modeling"", ""causal inference"", ""statistical analysis"", ""statistical modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-02488,Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""Scala""]","[""Python"", ""R"", ""SQL"", ""Scala"", ""data analysis"", ""experimentation"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01417,Principal Data Scientist Ml,nathansutton,"[""AWS"", ""Deep Learning"", ""Hadoop"", ""Machine Learning"", ""Python"", ""SQL"", ""Tensorflow""]","[""AWS"", ""Hadoop"", ""PyTorch"", ""Python"", ""SQL"", ""TensorFlow"", ""Tensorflow"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-00609,Commercial Data Science Internship Spring,nathansutton,"[""AWS"", ""Git"", ""Machine Learning"", ""PyTorch"", ""Python"", ""R"", ""SQL"", ""Snowflake"", ""Tableau"", ""TensorFlow"", ""scikit-learn""]","[""AWS"", ""Java"", ""Python"", ""R"", ""SQL"", ""Snowflake"", ""TensorFlow""]",WEAK_SILVER_LABEL
+keerthanshetty-02176,Director Of Machine Learning,nathansutton,"[""Git"", ""Python"", ""SQL""]","[""AWS"", ""Deep Learning"", ""Git"", ""Machine Learning"", ""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-01395,Data Scientist Auto Finance,nathansutton,"[""AWS"", ""Pandas"", ""Python"", ""SQL"", ""data science"", ""machine learning""]","[""AWS"", ""Python"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-00286,Ai Ml Lead,nathansutton,"[""Deep Learning"", ""Machine Learning"", ""PyTorch"", ""Python"", ""TensorFlow""]","[""NLP"", ""Python"", ""Tensorflow"", ""experimentation"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01575,Director Of User And Safety Data Science,nathansutton,"[""A/B testing"", ""SQL"", ""data visualization""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-03027,Information Technology Project Manager,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-01705,Staff Data Scientist,nathansutton,"[""Java"", ""Python"", ""R"", ""SQL"", ""Scala"", ""causal inference"", ""predictive modeling""]","[""Hadoop"", ""Java"", ""Python"", ""R"", ""SQL"", ""Scala"", ""causal inference"", ""predictive modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-02103,Staff Data Scientist,nathansutton,"[""Python"", ""machine learning"", ""statistical modeling""]","[""Python"", ""R"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01894,Junior Data Scientist Research Network,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""data visualization"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02275,Staff Data Scientist Revenue Cycle,nathansutton,"[""Python"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01274,Principal Data Scientist I,nathansutton,"[""Data Science"", ""Hadoop"", ""Python"", ""Spark"", ""machine learning""]","[""Hadoop"", ""Python"", ""Spark"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-02402,Data Scientist Senior Or Lead,nathansutton,"[""Hadoop"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Statistics""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02668,Data Science Intern Product Analytics Search Browse,nathansutton,"[""Python"", ""SQL"", ""statistics""]","[""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02966,Information Technology Specialist,batuhanmtl,"[""Python"", ""SQL""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01814,Senior Data Scientist,nathansutton,"[""PyTorch"", ""Python"", ""R"", ""Spark"", ""TensorFlow"", ""machine learning""]","[""Deep Learning"", ""Machine Learning"", ""PyTorch"", ""Python"", ""R"", ""Spark"", ""TensorFlow""]",WEAK_SILVER_LABEL
+keerthanshetty-00769,Senior Data Scientist,nathansutton,"[""Looker"", ""Python"", ""R"", ""SQL"", ""Spark"", ""Tableau""]","[""Looker"", ""Python"", ""R"", ""SQL"", ""Spark"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01896,Advanced Analytics Ai Ml Data Science Technical Manager,nathansutton,"[""SQL"", ""machine learning"", ""statistics""]","[""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00475,Data Scientist Lead,nathansutton,"[""machine learning""]","[""Java"", ""Python"", ""R"", ""TensorFlow"", ""data science"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-02937,Information Technology Project Manager,batuhanmtl,[],"[""Data Analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-00151,Data Scientist,nathansutton,"[""Java"", ""Python"", ""R"", ""Statistics""]","[""Java"", ""Machine Learning"", ""Python"", ""R"", ""TensorFlow"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-02033,Senior Data Scientist,nathansutton,"[""AWS"", ""Deep Learning"", ""PyTorch""]","[""Machine Learning"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00659,Senior Principal Data Scientist,nathansutton,"[""data science""]","[""data science"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01368,Sr Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01929,Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""statistical modeling""]","[""Data Science"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02404,Data Scientist All Levels,nathansutton,"[""A/B testing"", ""ETL"", ""Python"", ""R"", ""SQL"", ""causal inference"", ""statistical modeling""]","[""A/B testing"", ""Machine Learning"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02508,Data Scientist,nathansutton,"[""A/B testing"", ""Looker"", ""Python"", ""SQL"", ""Tableau""]","[""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00718,Data Scientist,nathansutton,"[""AWS"", ""Machine Learning"", ""PyTorch"", ""Python"", ""R"", ""SQL"", ""Tensorflow""]","[""Machine Learning"", ""PyTorch"", ""Python"", ""R"", ""SQL"", ""Tensorflow""]",WEAK_SILVER_LABEL
+keerthanshetty-00085,Associate Research Scientist,nathansutton,"[""SQL"", ""Statistics""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02345,Sr Manager Of Data Science Analytics,nathansutton,"[""Machine Learning"", ""Python"", ""R"", ""SQL"", ""data analysis"", ""statistical modeling"", ""statistics""]","[""Python"", ""R"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01773,Senior Machine Learning Researcher For Copilot,nathansutton,"[""NLP"", ""machine learning""]","[""NLP"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01797,Predictive Modeling Analyst Auto R D,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL"", ""predictive modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-02653,Senior Genomics Data Scientist,nathansutton,"[""Java"", ""Python"", ""R"", ""machine learning""]","[""AWS"", ""Java"", ""Machine Learning"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01923,Sr Data Scientist Capital Modeling,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01183,Data Science Manager Data Science,nathansutton,"[""SQL"", ""statistical analysis""]","[""SQL"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-00245,Head Of Operations Analytics,nathansutton,"[""Python""]","[""Python"", ""R""]",WEAK_SILVER_LABEL
+keerthanshetty-01089,Research Scientist Engineer Speech Recognition,nathansutton,"[""Python"", ""R"", ""SQL"", ""machine learning"", ""statistical modeling""]","[""Java"", ""Python"", ""R"", ""SAS""]",WEAK_SILVER_LABEL
+keerthanshetty-00471,Data Scientist Ii Algorithmic Justice Specialist,nathansutton,"[""Python"", ""R""]","[""Python"", ""R""]",WEAK_SILVER_LABEL
+keerthanshetty-02191,Global Senior Data Scientist,nathansutton,"[""Python"", ""R""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01863,Sr Data Science Manager Core Data Science Build,nathansutton,"[""Python"", ""SQL"", ""Spark"", ""Tableau""]","[""Python"", ""SQL"", ""Spark"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00949,Data Scientist Intern,nathansutton,"[""Statistics""]","[""Scala""]",WEAK_SILVER_LABEL
+keerthanshetty-01928,Senior Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""statistical modeling""]","[""Data Science"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00011,Data Scientist,nathansutton,"[""Pandas"", ""Spark""]","[""Deep Learning"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-00712,Principal Data Scientist,nathansutton,"[""AWS"", ""Python"", ""SQL"", ""Snowflake""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00333,Data Scientist Computer Vision,nathansutton,"[""Data Science"", ""Deep Learning"", ""Pandas"", ""PyTorch"", ""Statistical Analysis"", ""Tensorflow""]","[""Pandas"", ""PyTorch"", ""Tensorflow"", ""machine learning"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-00852,Senior Data Scientist,nathansutton,"[""AWS"", ""Deep Learning"", ""Git"", ""Python"", ""SQL""]","[""Deep Learning""]",WEAK_SILVER_LABEL
+keerthanshetty-02582,Principal Data Scientist Nlp,nathansutton,"[""Pandas"", ""Python"", ""data analysis"", ""machine learning"", ""scikit-learn""]","[""Python"", ""data analysis"", ""machine learning"", ""predictive modeling"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-01817,Senior Performance Marketing Data Science Manager,nathansutton,"[""Data Science"", ""SQL""]","[""Looker"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02145,Senior Data Scientist Enterprise Marketing,nathansutton,"[""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]","[""Looker"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00486,Data Scientist Lead Computer Vision Remote Work Available,nathansutton,"[""Java"", ""Python"", ""machine learning"", ""predictive modeling"", ""statistical analysis""]","[""Java"", ""Machine Learning"", ""Statistical Analysis"", ""Statistics"", ""predictive modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-02517,Senior Data Scientist Analytics,nathansutton,"[""Python"", ""R"", ""SQL"", ""data analysis"", ""statistics""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00220,Senior Data Scientist Modeler Cyber Risk Analytics Us Remote Option,nathansutton,"[""Data Analysis"", ""Data Visualization"", ""Python"", ""R"", ""SQL"", ""Statistics""]","[""Data visualization"", ""Python"", ""R"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01645,Data Scientist,nathansutton,"[""Data Science"", ""Machine Learning"", ""Python"", ""SQL""]","[""Machine Learning"", ""Python"", ""R"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01960,Ab Testing Data Scientist,nathansutton,"[""Pandas"", ""Python"", ""SQL"", ""statistics""]","[""A/B testing"", ""Python"", ""R"", ""SQL"", ""pandas""]",WEAK_SILVER_LABEL
+keerthanshetty-00756,Hr Decision Scientist,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01964,Director Of Biomedical Data Science,nathansutton,"[""Machine Learning"", ""Python"", ""R"", ""Statistical Analysis""]","[""Data visualization"", ""Python"", ""R""]",WEAK_SILVER_LABEL
+keerthanshetty-00051,Lead Data Scientist Simulation,nathansutton,"[""Deep Learning"", ""Statistical Modeling""]","[""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02358,Data Scientist,nathansutton,"[""Machine Learning"", ""Spark"", ""Statistics"", ""pandas""]","[""Machine Learning"", ""Pandas"", ""Python"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-00187,Senior Data Scientist,nathansutton,"[""Python"", ""Spark"", ""pandas""]","[""Python"", ""SQL"", ""pandas""]",WEAK_SILVER_LABEL
+keerthanshetty-02395,Senior Data Scientist,nathansutton,"[""Git"", ""NLP"", ""Python"", ""Snowflake"", ""Tensorflow"", ""causal inference""]","[""Python"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-02596,Associate Data Scientist,nathansutton,"[""Data Science"", ""Machine Learning"", ""Python"", ""SQL"", ""Statistics""]","[""Data Science"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01214,Senior Applied Scientist Experimentation,nathansutton,"[""Python"", ""causal inference"", ""machine learning"", ""statistics""]","[""Deep Learning"", ""Python"", ""SQL"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01160,Data Scientist,nathansutton,"[""Data Visualization"", ""Machine Learning"", ""Python"", ""SQL"", ""Statistical Analysis""]","[""Data Analysis"", ""Machine Learning"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01987,Senior Data Scientist Words With Friends,nathansutton,"[""AWS"", ""Airflow"", ""Python"", ""SQL"", ""Tableau"", ""data visualization"", ""machine learning"", ""predictive modeling"", ""statistics""]","[""Airflow"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00759,Decision Science Analyst Senior,nathansutton,"[""SAS"", ""SQL"", ""data analysis"", ""data visualization""]","[""Data visualization"", ""Python"", ""SAS"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02943,Information Technology System Administrator,batuhanmtl,[],"[""Machine Learning""]",WEAK_SILVER_LABEL
+keerthanshetty-00945,Data Scientist Us Design,nathansutton,"[""Python"", ""SAS"", ""SQL""]","[""Machine Learning"", ""Python"", ""SAS""]",WEAK_SILVER_LABEL
+keerthanshetty-01110,Data Scientist,nathansutton,"[""Data Science"", ""Machine Learning""]","[""AWS"", ""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-01357,Research Scientist Wgu Academy,nathansutton,"[""Python"", ""R"", ""SQL"", ""Tableau"", ""data visualization""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-03002,Information Technology Support Technician,batuhanmtl,[],"[""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01515,Data Scientist Measurement,nathansutton,"[""Looker"", ""Python"", ""SQL""]","[""Looker"", ""SQL"", ""data analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-02399,Data Science Manager,nathansutton,"[""Python"", ""R"", ""SQL"", ""Scala""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00382,Data Scientist Analytics,nathansutton,"[""SQL""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02014,Senior Data Scientist,nathansutton,"[""Data Science"", ""Machine Learning"", ""Python"", ""Statistical Modeling""]","[""Python"", ""SQL"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-02280,Lead Biostatistician Data Scientist,nathansutton,"[""Python"", ""R""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00989,Staff Data Scientist New Initiatives,nathansutton,"[""Python"", ""SQL"", ""Statistical Analysis""]","[""Machine Learning"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02120,Sr Data Scientist,nathansutton,"[""statistical modeling""]","[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-01132,Data Science Contractor,nathansutton,"[""AWS"", ""Python"", ""Snowflake"", ""pandas""]","[""AWS"", ""Pandas"", ""Python"", ""SQL"", ""Snowflake"", ""pandas""]",WEAK_SILVER_LABEL
+keerthanshetty-01059,Lead Data Scientist Financial Forecasting,nathansutton,"[""Pandas"", ""Python"", ""SQL"", ""data science""]","[""Python"", ""Snowflake""]",WEAK_SILVER_LABEL
+keerthanshetty-02001,Senior Data Scientist Growth,nathansutton,"[""A/B testing"", ""Python"", ""R"", ""SQL""]","[""A/B testing"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Statistics"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02651,Data Science Manager Personal Banking,nathansutton,"[""Data Science"", ""Machine Learning"", ""Python"", ""SQL""]","[""A/B testing"", ""Data Science"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02848,Information Technology Support Specialist,batuhanmtl,[],"[""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01850,Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""data analysis""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01006,Data Scientist Healthcare,nathansutton,"[""Python"", ""machine learning"", ""statistical analysis""]","[""Machine Learning"", ""Python"", ""Statistical Analysis"", ""machine learning"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-01788,Data Scientist,nathansutton,"[""AWS"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02410,Data Scientist,nathansutton,"[""Data Science"", ""Python"", ""SQL"", ""Tableau""]","[""Python"", ""SQL"", ""Tableau"", ""data science"", ""predictive modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-00722,Lead Data Scientist,nathansutton,"[""Python"", ""SQL"", ""Snowflake"", ""pandas"", ""scikit-learn""]","[""Python"", ""SQL"", ""Snowflake"", ""machine learning"", ""pandas"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-01887,Decision Scientist Marketing Analytics,nathansutton,"[""A/B testing"", ""Python"", ""R"", ""SQL"", ""experimentation"", ""predictive modeling"", ""statistical analysis""]","[""A/B testing"", ""Python"", ""R"", ""SQL"", ""data analysis"", ""data visualization"", ""pandas"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00433,Sr Operations Research Data Scientist,nathansutton,"[""Data Science""]","[""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00052,Senior Data Scientist,nathansutton,"[""Data Visualization"", ""Looker"", ""Tableau"", ""TensorFlow""]","[""PyTorch"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00283,Data Scientist Europe,nathansutton,"[""SQL""]","[""A/B testing"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02187,Data Scientist,nathansutton,"[""Data Visualization"", ""Machine Learning"", ""Pandas"", ""Python"", ""SQL"", ""Statistical Analysis"", ""scikit-learn""]","[""Machine Learning"", ""Pandas"", ""Python"", ""R"", ""SQL"", ""Spark"", ""TensorFlow"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-02324,Data Scientist Brand Protection,nathansutton,"[""Python"", ""R"", ""SAS"", ""SQL""]","[""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Scala""]",WEAK_SILVER_LABEL
+keerthanshetty-00418,Data Scientist Consultant,nathansutton,"[""AWS"", ""Deep Learning"", ""Machine Learning"", ""Python"", ""R"", ""SQL""]","[""AWS"", ""Data Science"", ""Deep Learning"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-00813,Data Scientist,nathansutton,"[""Python"", ""machine learning""]","[""AWS"", ""Pandas"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01279,Senior Data Scientist Linguistic Expert,nathansutton,"[""Data Science"", ""Machine Learning"", ""NLP"", ""Python"", ""Statistics""]","[""Data Science"", ""Machine Learning"", ""NLP"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01276,Data Science Intern,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00688,Manager Data Science,nathansutton,"[""AWS"", ""Airflow"", ""Deep Learning"", ""Python"", ""R"", ""SAS"", ""SQL"", ""Spark"", ""TensorFlow"", ""scikit-learn""]","[""Machine Learning"", ""Python"", ""R""]",WEAK_SILVER_LABEL
+keerthanshetty-02510,Director Research Science,nathansutton,"[""Data Science"", ""Machine Learning"", ""Python""]","[""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-00469,Staff Data Scientist Expansion Slack,nathansutton,"[""Data Science"", ""Hadoop"", ""Hive"", ""Machine Learning"", ""Python"", ""R"", ""Spark"", ""Statistical Modeling""]","[""Data Science"", ""Hadoop"", ""Hive"", ""Machine Learning"", ""Python"", ""R"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-02694,Data Scientist,nathansutton,"[""Python""]","[""Looker"", ""Python"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00817,Senior Data Scientist Automation,nathansutton,"[""Data Science"", ""Data visualization"", ""Machine Learning"", ""Python"", ""SQL""]","[""Data Science"", ""Machine Learning"", ""Python"", ""SQL"", ""Spark"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00165,Senior Climate Data Scientist,nathansutton,[],"[""Data Science""]",WEAK_SILVER_LABEL
+keerthanshetty-01437,Senior Data Scientist Feeds And Discover Analytics,nathansutton,"[""ETL"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""statistical analysis""]","[""Looker"", ""Machine Learning"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02863,Hybrid - Data & Analytics Manager (Information Technology Manager 1),batuhanmtl,"[""Data Analysis"", ""Data Visualization"", ""SQL""]","[""Machine Learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01034,Data Scientist,nathansutton,"[""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Spark"", ""Statistical Modeling""]","[""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02383,Data Scientist,nathansutton,"[""Python"", ""Spark"", ""TensorFlow""]","[""Python"", ""R"", ""SQL"", ""Spark"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-01866,Senior Applied Scientist,nathansutton,"[""Java"", ""PyTorch"", ""Python"", ""Spark"", ""TensorFlow""]","[""Deep Learning"", ""Java"", ""Machine Learning"", ""PyTorch"", ""Python"", ""Scala"", ""Spark"", ""TensorFlow"", ""Tensorflow""]",WEAK_SILVER_LABEL
+keerthanshetty-02524,Data Scientist,nathansutton,"[""Git"", ""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-00745,Manager Data Science,nathansutton,"[""data science"", ""machine learning""]","[""Data Science"", ""Machine Learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01759,Senior Data Scientist Machine Learning Platform,nathansutton,"[""Airflow"", ""Python""]","[""Pandas"", ""Python"", ""SQL"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-02317,Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02958,Information Technology Project Manager,batuhanmtl,[],"[""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-02845,Information Technology Business Partner,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-01596,Product Scientist,nathansutton,"[""Looker"", ""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01789,Sr Data Scientist Search Recommendations,nathansutton,"[""AWS"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02003,Senior Data Scientist,nathansutton,"[""Data Analysis"", ""Data Science"", ""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02209,Data Scientist Client Insights,nathansutton,"[""A/B testing"", ""data analysis""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01224,Mid Level Data Scientist Financial Services,nathansutton,"[""Python"", ""predictive modeling"", ""statistical analysis""]","[""Git"", ""Hive"", ""Python"", ""Snowflake"", ""Statistics"", ""predictive modeling"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-01957,Lead Marketing Data Scientist,nathansutton,"[""Machine Learning"", ""Python"", ""R"", ""SQL"", ""statistical modeling""]","[""Machine Learning"", ""Python"", ""R"", ""Snowflake""]",WEAK_SILVER_LABEL
+keerthanshetty-00081,Lead Data Scientist Product Growth,nathansutton,"[""SQL""]","[""A/B testing"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01724,Machine Learning Scientist,nathansutton,"[""machine learning""]","[""Machine Learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01707,Senior Data Scientist,nathansutton,"[""Python"", ""SQL"", ""machine learning""]","[""Machine Learning"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01358,Director Data Science Pl Us Auto Pricing Design,nathansutton,"[""Data Science""]","[""Data Science"", ""Machine Learning"", ""data analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-00264,Actuarial Analyst,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SAS"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01572,Lead Data Scientist,nathansutton,"[""Data Analysis"", ""Data Visualization"", ""Machine Learning"", ""Pandas"", ""Python"", ""SQL"", ""Spark"", ""Statistical Modeling""]","[""Machine Learning"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02917,Senior Information Technology Auditor,batuhanmtl,[],"[""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01311,Senior Product Data Scientist,nathansutton,"[""A/B testing"", ""Python"", ""R"", ""SQL"", ""data visualization""]","[""Airflow"", ""Looker"", ""Pandas"", ""Python"", ""R"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00961,Head Of Analytics Data Science,nathansutton,[],"[""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01805,Data Scientist,nathansutton,"[""Python"", ""statistical modeling""]","[""Data Analysis"", ""Data Science"", ""Python"", ""Statistical Modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-01988,Lead Data Scientist Supply Chain Us,nathansutton,"[""Python"", ""machine learning""]","[""Python"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01013,Lead Data Science Analyst Economic Capital,nathansutton,"[""Machine Learning"", ""Python"", ""R"", ""SAS"", ""SQL"", ""Tableau""]","[""Data Visualization"", ""Machine Learning"", ""R"", ""SAS"", ""Statistical Analysis"", ""Statistics"", ""Tableau"", ""data analysis"", ""machine learning"", ""statistical analysis"", ""statistical modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-01948,Senior Data Scientist Product Analytics,nathansutton,"[""AWS"", ""Python"", ""R"", ""SQL"", ""Tableau"", ""statistics""]","[""AWS"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02519,Data Scientist Podcast Monetization,nathansutton,"[""A/B testing"", ""Java"", ""Python"", ""SQL"", ""Scala"", ""Tableau"", ""machine learning"", ""pandas"", ""statistical modeling""]","[""A/B testing"", ""Looker"", ""Pandas"", ""Python"", ""R"", ""SQL"", ""Scala"", ""Statistics"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01816,Data Scientist I,nathansutton,"[""PyTorch"", ""Python"", ""R"", ""Spark"", ""TensorFlow""]","[""Deep Learning"", ""Machine Learning"", ""PyTorch"", ""Python"", ""R"", ""Spark"", ""TensorFlow""]",WEAK_SILVER_LABEL
+keerthanshetty-02295,Director Of Data Science Money,nathansutton,"[""Spark"", ""Tensorflow""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00547,Sr Data Scientist,nathansutton,"[""Data Science"", ""ETL"", ""Java"", ""Machine Learning"", ""Python"", ""R"", ""SAS"", ""SQL"", ""Statistics"", ""Tableau""]","[""Python"", ""R"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01021,Data Scientist,nathansutton,"[""Git"", ""Hadoop"", ""Hive"", ""Looker"", ""Python"", ""SQL"", ""Snowflake"", ""Spark"", ""Tableau""]","[""A/B testing"", ""Git"", ""Hadoop"", ""Hive"", ""Looker"", ""Python"", ""SQL"", ""Snowflake"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01906,Lead Data Scientist Zynga Games,nathansutton,"[""Data Science"", ""Deep Learning"", ""Machine Learning"", ""SQL"", ""Spark""]","[""Data Science"", ""Deep Learning"", ""Machine Learning"", ""SQL"", ""Spark"", ""Tensorflow""]",WEAK_SILVER_LABEL
+keerthanshetty-00897,Bi Engineer Fraud Detection,nathansutton,"[""Hive"", ""Python"", ""R"", ""SQL"", ""Tableau"", ""statistical analysis""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00023,Data Scientist Product,nathansutton,"[""A/B testing"", ""Data visualization"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]","[""AWS"", ""Data visualization"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01640,Senior Data Scientist Risk,nathansutton,"[""ETL"", ""Looker"", ""Python"", ""SQL""]","[""ETL"", ""Looker"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00797,Transparent Ly Data Scientist Manager,nathansutton,"[""AWS"", ""Python"", ""R"", ""SQL"", ""machine learning"", ""statistics""]","[""Machine Learning"", ""Python"", ""R"", ""Statistics"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01869,Data Scientist Marketing,nathansutton,"[""Python"", ""R"", ""SQL""]","[""A/B testing"", ""Python"", ""R"", ""SQL"", ""pandas"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-02957,Information Technology Network Engineer,batuhanmtl,[],"[""PyTorch""]",WEAK_SILVER_LABEL
+keerthanshetty-00604,Senior Applied Scientist,nathansutton,"[""Python"", ""SQL"", ""Spark"", ""Tableau"", ""data science"", ""machine learning""]","[""Machine Learning"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01273,Data Scientist Intern,nathansutton,"[""Hadoop"", ""Hive"", ""Java"", ""Python"", ""R"", ""Spark"", ""data science"", ""machine learning""]","[""Python"", ""R"", ""SQL"", ""Spark"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01375,Data Scientist Intern,nathansutton,"[""Python"", ""SQL"", ""causal inference"", ""machine learning"", ""pandas""]","[""Python"", ""SQL"", ""causal inference"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-00348,Junior Data Scientist,nathansutton,"[""Data visualization"", ""Python"", ""Statistics""]","[""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-02097,Principal Data Scientist Machine Learning,nathansutton,"[""Python"", ""R"", ""SQL""]","[""A/B testing"", ""Machine Learning"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02630,Data Scientist,nathansutton,"[""Data Analysis"", ""Data Science"", ""Machine Learning"", ""Python"", ""SQL"", ""Statistics""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02842,Senior Information Technology Auditor,batuhanmtl,"[""SQL""]","[""PyTorch""]",WEAK_SILVER_LABEL
+keerthanshetty-02973,"2024 Summer - Information Technology (IT) Internship - St. Petersburg, FL",batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-00002,Senior Data Scientist,nathansutton,"[""Deep Learning"", ""Machine Learning"", ""Python""]","[""AWS"", ""Deep Learning"", ""Machine Learning"", ""NLP"", ""PyTorch"", ""Python"", ""Spark"", ""Tensorflow""]",WEAK_SILVER_LABEL
+keerthanshetty-01233,Senior Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""causal inference""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02805,Senior Data Scientist International Growth,nathansutton,"[""A/B testing"", ""ETL"", ""Python"", ""R"", ""SQL"", ""statistical analysis""]","[""A/B testing"", ""ETL"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00522,Data Scientist Sr People Analytics,nathansutton,"[""Python"", ""R"", ""SQL"", ""Spark"", ""machine learning"", ""statistical analysis""]","[""Python"", ""R"", ""SQL"", ""data visualization"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-01652,Senior Data Scientist Retailer,nathansutton,"[""Deep Learning"", ""Java"", ""Python"", ""SQL"", ""causal inference"", ""experimentation"", ""machine learning""]","[""Python"", ""SQL"", ""causal inference"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01267,Data Scientist,nathansutton,"[""Data Analysis"", ""Machine Learning"", ""Python"", ""R"", ""SAS"", ""SQL"", ""Tableau""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00511,Data Science Lead Us Canada,nathansutton,"[""A/B testing"", ""Python"", ""R"", ""SQL"", ""Scala"", ""Spark"", ""data analysis"", ""data science"", ""experimentation"", ""machine learning"", ""statistical analysis""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00287,Senior Data Scientist,nathansutton,"[""Python"", ""SQL""]","[""Machine Learning"", ""Python"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00808,Senior Data Scientist Search And Recommendations,nathansutton,"[""NLP"", ""data science"", ""machine learning""]","[""Machine Learning"", ""NLP"", ""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-00007,Sr Data Scientist Search,nathansutton,"[""Machine Learning"", ""PyTorch"", ""Python"", ""R"", ""SQL"", ""TensorFlow"", ""scikit-learn""]","[""Machine Learning"", ""PyTorch"", ""Python"", ""R"", ""SQL"", ""Statistical Modeling"", ""Statistics"", ""TensorFlow"", ""experimentation"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-01044,Data Scientist,nathansutton,"[""Hadoop"", ""Python"", ""R"", ""SQL"", ""Statistics"", ""Tableau"", ""scikit-learn""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01581,Sr Data Scientist,nathansutton,"[""Python"", ""SQL"", ""machine learning"", ""statistical modeling""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02489,Data Science Manager,nathansutton,"[""Data Analysis"", ""Python"", ""R"", ""SQL"", ""Scala"", ""Statistics""]","[""Python"", ""R"", ""SQL"", ""Scala"", ""data analysis"", ""experimentation"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01419,Lead Data Scientist Healthcare Product Innovation Mlops,nathansutton,"[""Python"", ""SQL""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00445,Data Scientist,nathansutton,"[""Data Science"", ""Machine Learning"", ""Python"", ""Statistics""]","[""Data Science"", ""Machine Learning"", ""Python"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02384,Data Scientist,nathansutton,"[""Python"", ""SQL"", ""machine learning"", ""statistics""]","[""Machine Learning"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02657,Sr Data Scientist,nathansutton,"[""Python"", ""R"", ""data science"", ""machine learning"", ""statistics""]","[""Python"", ""R""]",WEAK_SILVER_LABEL
+keerthanshetty-02773,Senior Data Scientist Customer Analytics,nathansutton,"[""Looker"", ""Python"", ""SQL""]","[""Looker"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01442,Senior Data Science Analyst,nathansutton,"[""data analysis"", ""machine learning"", ""statistical analysis""]","[""Data Science"", ""Machine Learning"", ""Statistics"", ""data analysis"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-01142,Senior Data Scientist Inference Estimation,nathansutton,"[""Python"", ""SQL""]","[""NLP"", ""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00792,Lead Data Science Analyst,nathansutton,"[""Data Science"", ""machine learning"", ""statistical analysis"", ""statistics""]","[""Data Analysis"", ""Data Science"", ""Data Visualization"", ""Machine Learning"", ""Statistical Analysis"", ""Statistics"", ""data analysis"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-00933,Senior Data Scientist,nathansutton,"[""AWS"", ""Looker"", ""Python"", ""SQL"", ""Snowflake"", ""pandas""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01889,Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""statistical modeling""]","[""Python"", ""R""]",WEAK_SILVER_LABEL
+keerthanshetty-01931,Data Scientist,nathansutton,"[""Data Analysis"", ""Machine Learning"", ""Python"", ""SQL"", ""Spark""]","[""Python"", ""SQL"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-00443,Principal Data Scientist,nathansutton,"[""AWS"", ""Data Science"", ""Machine Learning"", ""Python"", ""Statistics""]","[""Data Science"", ""Machine Learning"", ""Python"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01017,Sr Product Manager Data Science And Machine Learning,nathansutton,"[""NLP"", ""PyTorch"", ""Tensorflow""]","[""NLP"", ""PyTorch"", ""Tensorflow""]",WEAK_SILVER_LABEL
+keerthanshetty-00735,Senior Data Scientist Growth Analytics,nathansutton,"[""Python"", ""SQL"", ""causal inference""]","[""NLP"", ""Python"", ""SQL"", ""Statistics"", ""pandas""]",WEAK_SILVER_LABEL
+keerthanshetty-00726,Senior Data Scientist,nathansutton,"[""Data Science"", ""Machine Learning"", ""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00634,Data Scientist,nathansutton,"[""Data Science"", ""Machine Learning"", ""Python"", ""SQL""]","[""Machine Learning"", ""Python"", ""R"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-02299,Sr Data Scientist Merchandise,nathansutton,"[""Data Visualization"", ""Hadoop"", ""Hive"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Spark"", ""Statistical Modeling""]","[""Hadoop"", ""Python"", ""R"", ""SQL"", ""Scala""]",WEAK_SILVER_LABEL
+keerthanshetty-01023,Marketing Data Scientist Manager,nathansutton,"[""A/B testing"", ""Looker"", ""Python"", ""SQL"", ""Tableau"", ""predictive modeling"", ""statistics""]","[""A/B testing"", ""Looker"", ""Python"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00164,Director Data Science Analytics,nathansutton,"[""SQL""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00172,Data Scientist,nathansutton,"[""Python"", ""SQL""]","[""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00607,Data Scientist Junior,nathansutton,"[""Python"", ""R"", ""SQL"", ""TensorFlow"", ""data visualization"", ""pandas"", ""scikit-learn""]","[""AWS"", ""Java"", ""Pandas"", ""Python"", ""R"", ""SQL"", ""Tableau"", ""TensorFlow""]",WEAK_SILVER_LABEL
+keerthanshetty-01516,Data Scientist Ecommerce,nathansutton,"[""A/B testing"", ""ETL"", ""Python"", ""R"", ""SQL""]","[""A/B testing"", ""Looker"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00611,Senior Data Scientist Delivery Technology,nathansutton,"[""Looker"", ""Python"", ""SQL"", ""Snowflake"", ""Tableau"", ""causal inference"", ""machine learning"", ""predictive modeling""]","[""Python"", ""SQL"", ""Snowflake"", ""causal inference"", ""machine learning"", ""predictive modeling"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00040,Senior Product Data Scientist,nathansutton,"[""Airflow"", ""Data Visualization"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]","[""Airflow"", ""Looker"", ""Pandas"", ""Python"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02264,Senior Data Scientist,nathansutton,"[""data science"", ""data visualization"", ""statistics""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01073,Lead Data Scientist,nathansutton,"[""Python"", ""SQL""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01369,Sr Data Scientist,nathansutton,"[""data analysis"", ""statistics""]","[""SAS"", ""Statistics"", ""data analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-01134,Senior Data Scientist Marketing,nathansutton,"[""Looker"", ""Python"", ""R"", ""SQL"", ""Snowflake"", ""Tableau""]","[""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00379,Senior Data Scientist Customer Analytics,nathansutton,"[""Python"", ""R"", ""SQL"", ""Statistics""]","[""Data Analysis"", ""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02864,Information Technology Risk Manager,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-02603,Staff Data Scientist Experimentation,nathansutton,"[""Python"", ""R"", ""SQL"", ""Tableau"", ""data science""]","[""Looker"", ""Pandas"", ""Python"", ""R"", ""Snowflake"", ""Tableau"", ""pandas""]",WEAK_SILVER_LABEL
+keerthanshetty-00863,Principal Data Scientist Fintech Lending Capital,nathansutton,"[""AWS"", ""Airflow"", ""Data Science"", ""Git"", ""Machine Learning"", ""PyTorch"", ""Python"", ""SQL"", ""Scala"", ""Spark"", ""Statistical Modeling"", ""Statistics"", ""Tensorflow"", ""scikit-learn""]","[""Machine Learning"", ""Python"", ""SQL"", ""Statistical Modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-01116,Applied Scientist,nathansutton,"[""Java"", ""Python"", ""Snowflake"", ""Spark""]","[""Python"", ""R"", ""SQL"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-00439,Data Scientist Ii,nathansutton,"[""A/B testing"", ""Pandas"", ""Python"", ""SQL""]","[""Pandas"", ""PyTorch"", ""Python"", ""SQL"", ""TensorFlow"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-00551,Data Scientist Aws Support Capacity Planning,nathansutton,"[""Python"", ""R"", ""SQL"", ""data analysis"", ""machine learning"", ""statistics""]","[""Python"", ""R"", ""SQL"", ""data analysis"", ""data science"", ""machine learning"", ""predictive modeling"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-02277,Sr Bioinformatics Scientist,nathansutton,"[""Python"", ""R"", ""SQL""]","[""AWS"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02511,Principal Data Scientist,nathansutton,"[""Deep Learning"", ""Hadoop"", ""Pandas"", ""Python"", ""R"", ""SQL"", ""Spark""]","[""Deep Learning"", ""Pandas"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02831,"Senior Project Manager, Information Technology PMO",batuhanmtl,[],"[""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01517,Data Scientist Developer Empowerment,nathansutton,"[""Git"", ""Looker"", ""Python"", ""SQL""]","[""Git"", ""Looker"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01433,Senior Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""Statistics"", ""Tableau""]","[""Python"", ""R"", ""SQL"", ""Tableau"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02076,Senior Data Scientist Risk Credit,nathansutton,"[""Looker"", ""Pandas"", ""PyTorch"", ""Python"", ""R"", ""SQL"", ""Statistics"", ""Tableau"", ""TensorFlow""]","[""Looker"", ""PyTorch"", ""Python"", ""R"", ""SQL"", ""Statistics"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00301,Decision Science Analyst I Adobe Analytics Remote Work Available,nathansutton,"[""Data visualization"", ""SAS"", ""SQL""]","[""Data visualization"", ""SAS"", ""SQL"", ""Snowflake"", ""Tableau"", ""data visualization""]",WEAK_SILVER_LABEL
+keerthanshetty-02550,Lead Data Science Consultant,nathansutton,"[""Looker"", ""Pandas"", ""Python"", ""SQL"", ""Spark"", ""Statistics"", ""Tableau"", ""Tensorflow""]","[""AWS"", ""Pandas"", ""PyTorch"", ""Python"", ""R"", ""SQL"", ""TensorFlow"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-00298,Decision Science Analyst Ii Machine Learning Remote Work Available,nathansutton,"[""Data visualization"", ""SAS"", ""SQL""]","[""Data visualization"", ""SAS"", ""SQL"", ""data visualization""]",WEAK_SILVER_LABEL
+keerthanshetty-01229,Data Scientist Usa,nathansutton,[],"[""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01625,Arity Data Science Manager Advertising Technology,nathansutton,"[""AWS"", ""Data Science"", ""Machine Learning"", ""Python"", ""Spark"", ""Tableau""]","[""Machine Learning"", ""Python"", ""R"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-01288,Senior Data Scientist,nathansutton,"[""Looker"", ""NLP"", ""SQL"", ""Tableau""]","[""Python"", ""R"", ""SQL"", ""data analysis"", ""data science"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01297,Senior Manager Of Data Science,nathansutton,"[""AWS"", ""Data Analysis"", ""Git"", ""Java"", ""Python"", ""R""]","[""AWS"", ""Data Analysis"", ""Git"", ""Java"", ""Machine Learning"", ""Python"", ""R""]",WEAK_SILVER_LABEL
+keerthanshetty-02921,Information Technology Support Analyst III,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-00336,Head Of Data Science,nathansutton,"[""Python"", ""R"", ""SAS"", ""SQL"", ""Statistics""]","[""SQL"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02441,Manager Data Science Go To Market,nathansutton,"[""experimentation""]","[""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02339,Manager Data Scientist Apollo Team,nathansutton,"[""AWS"", ""Python"", ""SQL"", ""Spark"", ""machine learning""]","[""AWS"", ""Deep Learning"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Scala"", ""Spark"", ""Statistical Modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-00964,Data Scientist Ii,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00281,Data Scientist Lead,nathansutton,"[""Java"", ""Machine Learning"", ""Python"", ""Statistical Analysis""]","[""Java"", ""Machine Learning"", ""Statistical Analysis"", ""Statistics"", ""predictive modeling"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-02084,Sr Innovation Data Scientist,nathansutton,"[""Python"", ""SQL"", ""Spark"", ""data analysis"", ""machine learning"", ""statistical modeling""]","[""Machine Learning"", ""Python"", ""R"", ""SAS"", ""SQL"", ""Tensorflow""]",WEAK_SILVER_LABEL
+keerthanshetty-02180,Data Scientist Product Analytics,nathansutton,"[""Looker"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02398,Data Scientist,nathansutton,"[""Data Science"", ""Machine Learning"", ""Python"", ""R"", ""SQL""]","[""Data Science"", ""Python"", ""R"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01286,Data Scientist,nathansutton,"[""Machine Learning"", ""Python"", ""SQL"", ""Statistics""]","[""Deep Learning"", ""NLP"", ""Python"", ""Snowflake"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-02378,Data Scientist,nathansutton,"[""Pandas"", ""PyTorch"", ""Python"", ""SQL""]","[""AWS"", ""Hive"", ""NLP"", ""Pandas"", ""PyTorch"", ""Python"", ""SQL"", ""data visualization""]",WEAK_SILVER_LABEL
+keerthanshetty-01216,Principal Data Scientist Strategic Operations,nathansutton,"[""SQL"", ""Tableau"", ""data visualization"", ""statistics""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01997,Senior Data Scientist Creator Promotion,nathansutton,"[""Data Science"", ""Python"", ""R"", ""SQL"", ""Statistics"", ""Tableau""]","[""Data Science"", ""Python"", ""R"", ""SQL"", ""Statistics"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01736,Data Scientist Simulation,nathansutton,"[""Statistics""]","[""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01087,Principal Data Scientist Customer Analytics,nathansutton,"[""A/B testing"", ""Python"", ""R"", ""SQL""]","[""A/B testing"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01556,Manager Growth Marketing Analytics,nathansutton,"[""SQL"", ""Statistics"", ""data analysis""]","[""Python"", ""R"", ""SQL"", ""data visualization"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01646,Senior Data Scientist Nlp,nathansutton,"[""Data Science"", ""Machine Learning"", ""NLP"", ""Python"", ""SQL"", ""Tableau""]","[""Data Science"", ""Data Visualization"", ""Machine Learning"", ""NLP"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01993,Data Scientist,nathansutton,"[""SQL"", ""machine learning"", ""statistics""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00969,Lead Data Scientist Dl Ai Modeling Forecasting Canada,nathansutton,"[""Data Science"", ""Deep Learning"", ""Machine Learning"", ""Python"", ""SQL"", ""Statistics"", ""Tableau""]","[""Data Science"", ""Data Visualization"", ""Deep Learning"", ""Python"", ""SQL"", ""Statistics"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02219,Data Scientist Ii Bank,nathansutton,"[""Python"", ""SQL"", ""Statistics""]","[""Machine Learning"", ""SQL"", ""Snowflake"", ""Statistics"", ""predictive modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-00402,Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL""]","[""AWS"", ""Hadoop"", ""Hive"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00309,Senior Data Scientist,nathansutton,"[""Data Analysis"", ""Data Visualization"", ""Machine Learning"", ""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02964,Information Technology Security Administrator,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-00575,Data Scientist Co Op Spring,nathansutton,"[""Python"", ""R"", ""SQL"", ""data visualization"", ""machine learning""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02908,Information Technology Business Consultant,batuhanmtl,[],"[""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00448,Senior Data Scientist,nathansutton,"[""Data Visualization"", ""Machine Learning"", ""Python""]","[""Data Visualization"", ""Machine Learning"", ""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00249,Senior Data Scientist Product,nathansutton,"[""Data Visualization"", ""Python"", ""R"", ""SQL""]","[""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-02682,Assistant Director Data Science,nathansutton,"[""Deep Learning"", ""Python""]","[""Machine Learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01916,Lead Data Scientist Ios Pod,nathansutton,"[""Data Science"", ""Machine Learning"", ""Statistics""]","[""Data Science"", ""Machine Learning"", ""SQL"", ""Scala"", ""Spark"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01455,Staff Data Scientist,nathansutton,"[""Python"", ""SQL"", ""Spark"", ""scikit-learn""]","[""Python"", ""SQL"", ""Spark"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-00398,Senior Research Scientist Algorithms Engineering,nathansutton,"[""Java"", ""Python"", ""Scala""]","[""PyTorch"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01671,Senior Forecast Modeling Manager,nathansutton,"[""Python"", ""R"", ""SQL"", ""Tableau""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01940,Data Scientist,nathansutton,"[""Data Visualization"", ""Python"", ""R"", ""SQL""]","[""A/B testing"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00542,Regular Data Scientist Analytics Market Optimization,nathansutton,"[""A/B testing"", ""Python"", ""SQL"", ""statistics""]","[""A/B testing"", ""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01992,Staff Data Scientist,nathansutton,"[""Python"", ""SQL"", ""machine learning"", ""statistics""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00975,Senior Data Scientist,nathansutton,"[""Machine Learning"", ""Python"", ""SQL""]","[""Machine Learning"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01356,Senior Research Scientist Wgu Academy,nathansutton,"[""Python"", ""R"", ""SQL"", ""Tableau"", ""data analysis"", ""data visualization""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00938,Data Scientist,nathansutton,"[""Data Analysis"", ""Python"", ""SQL""]","[""Data Analysis"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00291,Data Scientist,nathansutton,"[""Data visualization"", ""Python"", ""SQL""]","[""Python"", ""SQL"", ""data visualization""]",WEAK_SILVER_LABEL
+keerthanshetty-02416,Principal Data Scientist Developer Productivity,nathansutton,"[""Python"", ""R"", ""SQL"", ""Tableau"", ""statistics""]","[""Python"", ""R"", ""SQL"", ""Tableau"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02415,Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""causal inference"", ""data visualization"", ""machine learning"", ""statistics""]","[""Data visualization"", ""R"", ""SQL"", ""Statistics"", ""causal inference"", ""data visualization"", ""machine learning"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00263,Data Scientist,nathansutton,"[""Python"", ""R"", ""Scala""]","[""Python"", ""R"", ""SQL"", ""Scala"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00496,Senior Manager Data Science,nathansutton,"[""machine learning"", ""statistical analysis""]","[""Data Science"", ""machine learning"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-01798,Data Scientist Manager Pricing R D Auto,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL"", ""predictive modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-02758,Data Science Manager,nathansutton,"[""Python"", ""SQL"", ""Statistics""]","[""Python"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00824,Principal Data Scientist Member Experience,nathansutton,"[""Data Science"", ""Python"", ""R""]","[""Data Science"", ""Python"", ""R"", ""Statistical Analysis"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-00868,Research Scientist Computational Biology,nathansutton,"[""Python"", ""R""]","[""Machine Learning"", ""Python"", ""R"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02166,Lead Staff Data Scientist,nathansutton,"[""Python""]","[""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-02256,Data Scientist,nathansutton,"[""AWS"", ""Data Visualization"", ""Java"", ""Python"", ""Scala"", ""Statistical Analysis""]","[""AWS"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00526,Senior Data Scientist,nathansutton,"[""Deep Learning"", ""Pandas"", ""Python"", ""SQL"", ""Snowflake"", ""Tensorflow""]","[""Machine Learning"", ""Pandas"", ""Python"", ""SQL"", ""Snowflake"", ""Statistical Modeling"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-00284,Analytics Research Manager Heor,nathansutton,"[""R"", ""SAS""]","[""R"", ""SAS""]",WEAK_SILVER_LABEL
+keerthanshetty-02993,Information Technology Specialist 2 (NY HELPs) - 2921,batuhanmtl,[],"[""Java""]",WEAK_SILVER_LABEL
+keerthanshetty-00238,Experience Data Scientist Bring Your Voice,nathansutton,"[""Data Analysis"", ""Data Visualization"", ""Java"", ""Python"", ""R"", ""SAS"", ""SQL""]","[""Java"", ""Python"", ""R"", ""SAS"", ""SQL"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01490,Senior Data Scientist Commerce Platform,nathansutton,"[""A/B testing"", ""Python"", ""SQL"", ""causal inference"", ""data visualization"", ""statistics""]","[""A/B testing"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02005,Data Scientist Biosensor Analytics,nathansutton,"[""Data Analysis"", ""Deep Learning"", ""Machine Learning"", ""Python""]","[""Python""]",WEAK_SILVER_LABEL
+keerthanshetty-00003,Staff Data Scientist,nathansutton,"[""SQL""]","[""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00662,Senior Data Scientist,nathansutton,"[""Python"", ""SQL"", ""machine learning"", ""statistical analysis""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-03026,Information Technology Support Specialist,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-02623,Sr Data Scientist Ads Marketplace Analytics,nathansutton,"[""A/B testing"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau""]","[""A/B testing"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau"", ""experimentation""]",WEAK_SILVER_LABEL
+keerthanshetty-00436,Data Scientist Promotion Strategy,nathansutton,[],"[""Python"", ""causal inference"", ""data science"", ""statistical modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-02054,Manager Data Science,nathansutton,"[""A/B testing"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau"", ""data visualization"", ""statistical analysis""]","[""A/B testing"", ""Looker"", ""Python"", ""R"", ""SQL"", ""Tableau"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01862,Senior Data Science Manager Pricing Promotions,nathansutton,"[""A/B testing"", ""data analysis"", ""data science"", ""machine learning""]","[""Python"", ""SQL"", ""Snowflake"", ""Spark"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01203,Data Scientist,nathansutton,"[""data science"", ""machine learning"", ""statistics""]","[""Scala"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02631,Senior Manager Data Science,nathansutton,"[""AWS"", ""Python"", ""R"", ""SQL"", ""Snowflake"", ""data science"", ""machine learning""]","[""AWS"", ""Data Science"", ""Machine Learning"", ""Python"", ""SQL"", ""Snowflake"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02799,Data Scientist Ai Ml,nathansutton,"[""Python"", ""SQL"", ""Statistics""]","[""Machine Learning"", ""Python"", ""SQL"", ""Spark"", ""machine learning"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-00048,Senior Full Stack Data Scientist,nathansutton,[],"[""AWS"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02172,Data Scientist,nathansutton,"[""Data Visualization"", ""Machine Learning"", ""Python"", ""SQL""]","[""Data visualization"", ""Machine Learning"", ""Python"", ""SQL"", ""data analysis"", ""data visualization"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-01567,Data Scientist I Product Analytics,nathansutton,"[""Python"", ""SQL""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02448,Data Scientist,nathansutton,"[""NLP"", ""Pandas"", ""Python"", ""Statistics"", ""Tensorflow"", ""scikit-learn""]","[""NLP"", ""Pandas"", ""Python"", ""Statistics"", ""TensorFlow"", ""Tensorflow"", ""machine learning"", ""scikit-learn""]",WEAK_SILVER_LABEL
+keerthanshetty-00656,Sr Data Scientist Partnership Analytics,nathansutton,"[""SQL"", ""Tableau""]","[""Python"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00450,Senior Data Scientist,nathansutton,"[""Data Science"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Statistics""]","[""Python"", ""R"", ""SQL"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02025,Senior Data Scientist,nathansutton,"[""AWS"", ""Machine Learning"", ""Python"", ""SQL"", ""Spark""]","[""Python"", ""R"", ""SQL"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-00899,Data Scientist Statistician,nathansutton,"[""data analysis"", ""statistical modeling""]","[""data analysis"", ""predictive modeling"", ""statistical modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-02396,Lead Data Science Analyst,nathansutton,"[""data science"", ""machine learning"", ""statistical analysis""]","[""Data Analysis"", ""Data Science"", ""Data Visualization"", ""Machine Learning"", ""Statistical Analysis"", ""Statistics"", ""data analysis"", ""data science"", ""machine learning"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-01077,Sr Auto Data Scientist Pricing R D,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R"", ""SQL"", ""predictive modeling""]",WEAK_SILVER_LABEL
+keerthanshetty-01011,Staff Data Scientist Sustainability,nathansutton,"[""Python"", ""SQL"", ""experimentation""]","[""Machine Learning"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00586,Associate Data Analyst Health Data Scientist R Gis Remote,nathansutton,"[""R"", ""SAS""]","[""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01624,Arity Data Scientist Expert Ml Researcher,nathansutton,"[""Data Science"", ""Deep Learning"", ""Machine Learning"", ""Python"", ""R"", ""Spark"", ""Statistical Modeling""]","[""Python"", ""R"", ""Spark"", ""data science""]",WEAK_SILVER_LABEL
+keerthanshetty-00871,Data Scientist,nathansutton,"[""A/B testing"", ""Data visualization"", ""Pandas"", ""Python"", ""R"", ""SQL""]","[""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00865,Senior Data Scientist Inference Estimation,nathansutton,"[""Python"", ""SQL"", ""Statistical Modeling""]","[""Python"", ""SQL"", ""Statistics"", ""pandas""]",WEAK_SILVER_LABEL
+keerthanshetty-01647,Senior Data Scientist Guidewire Analytics,nathansutton,"[""Python"", ""R"", ""SQL""]","[""Python"", ""R""]",WEAK_SILVER_LABEL
+keerthanshetty-00939,Data Scientist,nathansutton,"[""Statistical Analysis""]","[""AWS"", ""Python"", ""SQL"", ""Statistical Analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-02811,Lead Data Scientist,nathansutton,"[""Python"", ""SQL""]","[""A/B testing"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-02825,ServiceNow - Information Technology Manager,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-01558,Data Science Summer Intern,nathansutton,"[""Python"", ""SQL""]","[""Data Science"", ""Data Visualization"", ""Python"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01003,Data Science Manager Anti Money Laundering,nathansutton,"[""AWS"", ""Python"", ""SQL"", ""Snowflake"", ""Spark""]","[""AWS"", ""Deep Learning"", ""Machine Learning"", ""Python"", ""SQL"", ""Scala"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-02606,Data Science Manager,nathansutton,"[""Airflow"", ""Looker"", ""Pandas"", ""Python"", ""SQL"", ""Snowflake"", ""Tableau"", ""scikit-learn""]","[""Python"", ""Snowflake"", ""Tableau"", ""pandas""]",WEAK_SILVER_LABEL
+keerthanshetty-02660,Senior Data Scientist,nathansutton,"[""Python"", ""machine learning"", ""statistics""]","[""Data Science"", ""Machine Learning"", ""Python"", ""Statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01094,Senior Data Scientist Ads Sales,nathansutton,"[""A/B testing"", ""Python"", ""R"", ""SQL"", ""data science""]","[""A/B testing"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-01459,Senior Data Scientist Product Platform,nathansutton,"[""A/B testing"", ""Pandas"", ""Python"", ""SQL"", ""Statistics"", ""scikit-learn""]","[""A/B testing"", ""Pandas"", ""Python"", ""SQL"", ""experimentation"", ""scikit-learn"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-01498,Applied Scientist Ad Targeting,nathansutton,"[""Python"", ""R"", ""SQL"", ""causal inference"", ""machine learning"", ""pandas"", ""predictive modeling""]","[""Pandas"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-03011,Information Technology Manager,batuhanmtl,[],"[""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00954,Data Scientist Lead,nathansutton,"[""Data Analysis"", ""Data Visualization"", ""Looker"", ""Machine Learning"", ""Python"", ""SQL"", ""Statistical Modeling"", ""Tableau""]","[""Machine Learning"", ""Python"", ""SQL"", ""Statistics"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00934,Data Science Manager Demand Forecasting,nathansutton,"[""Git"", ""Python"", ""R"", ""SQL""]","[""Git"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00285,Data Science Intern,nathansutton,"[""Python"", ""SQL"", ""Statistics"", ""scikit-learn""]","[""Python"", ""SQL"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02370,Senior Machine Learning Modeller,nathansutton,"[""AWS"", ""Deep Learning"", ""Java"", ""Machine Learning"", ""Pandas"", ""Python"", ""Snowflake"", ""Tableau"", ""TensorFlow""]","[""AWS"", ""Deep Learning"", ""Java"", ""Machine Learning"", ""Pandas"", ""Python"", ""Snowflake"", ""Tableau"", ""TensorFlow""]",WEAK_SILVER_LABEL
+keerthanshetty-02580,Staff Data Scientist,nathansutton,"[""A/B testing"", ""Data Science"", ""SQL""]","[""A/B testing"", ""SQL"", ""data science""]",WEAK_SILVER_LABEL
+keerthanshetty-00323,Data Science Senior Consultant,nathansutton,"[""Data Analysis"", ""Data Science"", ""Machine Learning"", ""Python"", ""SQL"", ""Statistics""]","[""AWS"", ""Hadoop"", ""Java"", ""Machine Learning"", ""Python"", ""R"", ""SQL"", ""Scala"", ""Snowflake"", ""Spark"", ""TensorFlow""]",WEAK_SILVER_LABEL
+keerthanshetty-02201,Data Scientist Market Intelligence,nathansutton,"[""Python"", ""R"", ""SQL"", ""Tableau""]","[""Hadoop"", ""Python"", ""R"", ""SQL"", ""Statistics"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00178,Senior Data Scientist Growth Personalization,nathansutton,"[""Pandas"", ""Python"", ""R"", ""SQL"", ""data analysis"", ""machine learning"", ""statistical modeling""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-01412,Senior Data Scientist Data Products,nathansutton,"[""Airflow"", ""Machine Learning"", ""Python"", ""SQL"", ""Snowflake""]","[""Machine Learning"", ""NLP"", ""Python"", ""Snowflake"", ""pandas""]",WEAK_SILVER_LABEL
+keerthanshetty-01560,Senior Data Scientist,nathansutton,"[""AWS"", ""PyTorch"", ""Python"", ""R"", ""Snowflake"", ""TensorFlow"", ""machine learning""]","[""Hadoop"", ""Hive"", ""Machine Learning"", ""Python"", ""SQL"", ""Spark""]",WEAK_SILVER_LABEL
+keerthanshetty-01381,Associate Research Scientist,nathansutton,"[""Python"", ""R"", ""SAS"", ""data analysis""]","[""Data visualization"", ""Python"", ""R""]",WEAK_SILVER_LABEL
+keerthanshetty-01139,Principal Data Scientist,nathansutton,"[""AWS"", ""Hadoop"", ""Hive"", ""Python"", ""Spark"", ""TensorFlow""]","[""AWS"", ""Data Analysis"", ""Hadoop"", ""Hive"", ""Machine Learning"", ""Python"", ""Spark"", ""Statistical Modeling"", ""TensorFlow""]",WEAK_SILVER_LABEL
+keerthanshetty-02866,Information Technology Support Specialist,batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-01140,Data Scientist Growth,nathansutton,"[""R"", ""data analysis"", ""experimentation"", ""machine learning""]","[""AWS""]",WEAK_SILVER_LABEL
+keerthanshetty-00903,Data Scientist Finance,nathansutton,"[""Python"", ""R"", ""SQL"", ""experimentation"", ""statistical analysis""]","[""A/B testing"", ""Python"", ""R"", ""SQL"", ""experimentation"", ""statistical analysis""]",WEAK_SILVER_LABEL
+keerthanshetty-02879,Director of Information Technology,batuhanmtl,[],"[""AWS""]",WEAK_SILVER_LABEL
+keerthanshetty-00815,Data Scientist Invoices,nathansutton,"[""Looker"", ""Python"", ""SQL""]","[""Looker"", ""Python"", ""SQL"", ""Statistics"", ""machine learning"", ""statistics""]",WEAK_SILVER_LABEL
+keerthanshetty-02471,Research Scientist All Levels,nathansutton,"[""Python"", ""SQL""]","[""Deep Learning"", ""Machine Learning"", ""Python"", ""SQL"", ""causal inference"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-00896,Data Scientist,nathansutton,"[""Python"", ""R"", ""SQL"", ""Tableau""]","[""Python"", ""R"", ""SQL"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00131,Lead Data Scientist,nathansutton,"[""machine learning"", ""statistics""]","[""Data visualization"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-00357,Senior Data Scientist Shop Europe,nathansutton,"[""Python""]","[""Python"", ""experimentation"", ""machine learning""]",WEAK_SILVER_LABEL
+keerthanshetty-00420,Data Science Trainee,nathansutton,"[""Machine Learning"", ""Python"", ""R"", ""SAS"", ""SQL"", ""Spark"", ""Statistics""]","[""AWS"", ""Machine Learning"", ""Python"", ""R"", ""SAS"", ""SQL"", ""Spark"", ""Statistics"", ""Tableau""]",WEAK_SILVER_LABEL
+keerthanshetty-00915,Data Scientist,nathansutton,"[""Java"", ""Python"", ""R"", ""SAS"", ""SQL"", ""Spark""]","[""Machine Learning"", ""Python"", ""R"", ""SQL""]",WEAK_SILVER_LABEL
+keerthanshetty-03044,Information Technology Specialist (Policy and Planning) (Direct Hire),batuhanmtl,[],"[""R""]",WEAK_SILVER_LABEL
+keerthanshetty-02625,Data Scientist,nathansutton,"[""Python"", ""SQL""]","[""Python"", ""SQL""]",WEAK_SILVER_LABEL

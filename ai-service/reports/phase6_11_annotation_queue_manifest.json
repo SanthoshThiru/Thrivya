@@ -1,0 +1,33 @@
+{
+  "phase": "6.11",
+  "status": "BLIND_HUMAN_ANNOTATION_QUEUE_PREPARED",
+  "purpose": "Prepare human ground-truth annotations for the exact Phase 6.10 held-out test records.",
+  "record_count": 457,
+  "batch_size": 50,
+  "batch_count": 10,
+  "source_test_split": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\data\\processed\\phase6_8_jd_skill_dataset_silver\\test.jsonl",
+  "source_test_split_sha256": "10b9cd20a569f603a03d3a8206cedc1309cd79d4585e1e77e1592c3aa88ca7bf",
+  "phase6_10_comparison_report": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_10_model_comparison.json",
+  "phase6_10_comparison_report_sha256": "46808872a53cd33f9c7d6ae082cd655383f3e10cd26427c951b40e58d703adb5",
+  "annotation_policy": {
+    "blind_review": true,
+    "silver_labels_exported": false,
+    "model_predictions_exported": false,
+    "human_labels_generated": false,
+    "review_status_initial_value": "TODO",
+    "approval_rule": "Only a human-reviewed, valid JSON string array with reviewer initials and APPROVED status may count as ground truth."
+  },
+  "batching": "Rows are kept in source test-split order and assigned sequential batch numbers; batch number is workflow organization, not a sampling weight.",
+  "outputs": {
+    "annotation_queue_csv": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_11_blind_human_annotation_queue.csv",
+    "manifest_json": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_11_annotation_queue_manifest.json"
+  },
+  "safety": {
+    "model_trained": false,
+    "model_activated": false,
+    "database_modified": false,
+    "taxonomy_modified": false,
+    "source_dataset_modified": false
+  },
+  "next_step": "Human reviewers must read each full job description and enter only genuinely required skills. Do not copy silver labels or model predictions as human labels."
+}

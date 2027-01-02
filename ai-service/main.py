@@ -12,6 +12,7 @@ from api.resume_routes import router as resume_router
 from api.market_demand_routes import router as market_demand_router
 from api.jd_skill_routes import router as jd_skill_router
 from api.model_routes import router as model_router
+from api.jd_model_preview_routes import router as experimental_jd_model_router
 
 from services.catalog import get_reference_health
 
@@ -34,6 +35,7 @@ app.include_router(resume_router)
 app.include_router(market_demand_router)
 app.include_router(jd_skill_router)
 app.include_router(model_router)
+app.include_router(experimental_jd_model_router)
 
 
 @app.get("/")

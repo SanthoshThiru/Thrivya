@@ -1,0 +1,47 @@
+{
+  "report_name": "THRIVYA Phase 6.2 Mapping Reconciliation",
+  "phase": "6.2",
+  "dataset_version": "2026-12-09",
+  "local_crosswalk": {
+    "local_rows": 8763,
+    "dataset_versions": [
+      "2026-12-09"
+    ],
+    "status_counts": {
+      "APPROVED": 57,
+      "PENDING": 84,
+      "REJECTED": 0,
+      "UNMATCHED": 8622
+    },
+    "duplicate_skill_keys_by_source": {
+      "essential": [],
+      "software": []
+    },
+    "invalid_status_rows": [],
+    "approved_missing_canonical_or_uri": [],
+    "pending_review_count": 84
+  },
+  "database": {
+    "status": "MATCH",
+    "dataset_version": "2026-12-09",
+    "status_counts": {
+      "APPROVED": 57,
+      "PENDING": 84,
+      "REJECTED": 0,
+      "UNMATCHED": 8622
+    },
+    "local_database_counts_match": true,
+    "difference_database_minus_local": {
+      "APPROVED": 0,
+      "PENDING": 0,
+      "REJECTED": 0,
+      "UNMATCHED": 0
+    }
+  },
+  "safety": {
+    "database_mutated": false,
+    "mappings_approved_or_rejected": false,
+    "source_crosswalks_modified": false
+  },
+  "structural_status": "PASS"
+}

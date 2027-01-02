@@ -1,0 +1,28 @@
+{
+  "phase": "6.12",
+  "status": "WAITING_FOR_COMPLETE_HUMAN_ANNOTATIONS",
+  "evaluation_basis": "independently approved human annotations; metrics are limited to the Phase 6.10 shared skill vocabulary",
+  "queue_record_count": 457,
+  "approved_annotation_count": 0,
+  "remaining_annotation_count": 457,
+  "annotation_coverage": 0.0,
+  "review_status_counts": {
+    "TODO": 457
+  },
+  "shared_skill_vocabulary_count": 33,
+  "out_of_vocabulary_human_skill_mentions": 0,
+  "out_of_vocabulary_skill_frequency": {},
+  "validation_errors": [],
+  "metrics": null,
+  "interpretation": "Human annotations outside the 33-label Phase 6.10 vocabulary are preserved and reported, but excluded from these closed-vocabulary metrics. They must not be interpreted as skills the model can detect.",
+  "outputs": {
+    "report_json": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_12_human_ground_truth_evaluation.json",
+    "per_label_csv": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_12_human_ground_truth_per_label.csv",
+    "per_record_csv": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_12_human_ground_truth_per_record.csv"
+  },
+  "deployment": {
+    "model_activated": false,
+    "database_modified": false,
+    "taxonomy_modified": false
+  }
+}

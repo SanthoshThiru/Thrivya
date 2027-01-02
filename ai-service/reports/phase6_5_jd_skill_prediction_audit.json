@@ -1,0 +1,31 @@
+{
+  "report_name": "THRIVYA Phase 6.5 JD Skill Candidate Baseline Export",
+  "phase": "6.5",
+  "status": "EXPORTED",
+  "input_file": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_4_jd_annotations.csv",
+  "output_file": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_5_jd_skill_predictions.csv",
+  "input_rows": 100,
+  "prediction_rows": 100,
+  "model_name": "esco_exact_phrase_candidate_baseline",
+  "model_version": "ESCO_ARCHIVE:EXACT_CANONICAL_LABEL_OR_ALIAS:v1",
+  "method": "Exact ESCO canonical-label and alias phrase matching",
+  "candidate_count": {
+    "total": 1281,
+    "mean_per_record": 12.81,
+    "maximum_per_record": 31
+  },
+  "ambiguous_candidate_count_total": 34,
+  "interpretation": [
+    "This is a deterministic taxonomy-matching baseline, not a trained ML model.",
+    "Extracted phrases are candidates and are not proof that a skill is required.",
+    "Mentions in company descriptions, benefits, negations, or incidental text may be false positives.",
+    "No semantic synonym inference or context classification is performed.",
+    "Human-approved annotations are still required before reporting precision, recall, or F1.",
+    "No database, taxonomy mapping, model registry, or model artifact was modified."
+  ],
+  "benchmark_compatibility": "The output contains record_id and predicted_required_skills_json columns accepted by the Phase 6.4 benchmark.",
+  "model_trained": false,
+  "model_activated": false,
+  "database_mutated": false,
+  "taxonomy_mappings_changed": false
+}

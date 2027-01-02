@@ -1,0 +1,82 @@
+{
+  "phase": "6.13",
+  "status": "EXPERIMENTAL_MODEL_TRAINED_AND_COMPARED_ON_WEAK_SUPERVISION_LABELS",
+  "model_name": "tfidf_ovr_sgd_jd_skill_consensus_model",
+  "algorithm": "TF-IDF word unigrams/bigrams + One-vs-Rest SGDClassifier (log-loss)",
+  "label_type": "WEAK_SUPERVISION_CONSENSUS; NOT HUMAN_VERIFIED_GROUND_TRUTH",
+  "interpretation_warning": "All reported metrics measure agreement with Phase 6.12 algorithmically generated weak-supervision labels. They are not human-ground-truth accuracy, hiring prediction quality, or production readiness.",
+  "dataset": {
+    "source_phase": "6.12",
+    "quality_report": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_12_weak_supervision_quality.json",
+    "quality_report_sha256": "d8c39f3d15def39c09d53d992a4d62c3ad47d2024e92d37ff012c636f70063b8",
+    "split_counts": {
+      "train": 2135,
+      "validation": 458,
+      "test": 457
+    },
+    "case_normalized_label_count_before_frequency_filter": 274,
+    "retained_model_label_count": 24,
+    "min_label_frequency": 60,
+    "test_label_coverage_in_model_vocabulary": 0.8260303687635575,
+    "test_label_mentions_total_case_normalized": 2305,
+    "test_label_mentions_retained": 1904
+  },
+  "threshold_selected_on_validation_micro_f1": 0.55,
+  "validation_micro_f1_by_threshold": {
+    "0.20": 0.8118859333812605,
+    "0.25": 0.8177604293730178,
+    "0.30": 0.8228258160976826,
+    "0.35": 0.8259989883662114,
+    "0.40": 0.8274098695985681,
+    "0.45": 0.8282304099636741,
+    "0.50": 0.8272416513278991,
+    "0.55": 0.8284118116520351,
+    "0.60": 0.8274002157497303,
+    "0.65": 0.8219252795200437
+  },
+  "phase6_13_test_metrics_against_weak_consensus_labels": {
+    "micro_precision": 0.8412180532898315,
+    "micro_recall": 0.8125,
+    "micro_f1": 0.8266096713865883,
+    "macro_precision": 0.7139696814922276,
+    "macro_recall": 0.6559771602025227,
+    "macro_f1": 0.6710593865691563,
+    "subset_accuracy": 0.3610503282275711
+  },
+  "phase6_9_baseline_test_metrics_against_same_weak_consensus_labels": {
+    "micro_precision": 0.7838444278234854,
+    "micro_recall": 0.5504201680672269,
+    "micro_f1": 0.6467139771675409,
+    "macro_precision": 0.5533033232930612,
+    "macro_recall": 0.40087426820798866,
+    "macro_f1": 0.4456674829464324,
+    "subset_accuracy": 0.1422319474835886
+  },
+  "comparison": {
+    "test_records_shared": 457,
+    "case_normalized_shared_label_count": 20,
+    "phase6_9_artifact": {
+      "artifact": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\artifacts\\phase6_9_jd_skill_baseline.joblib",
+      "artifact_sha256": "a663434da78479f1c940b1db30ed81b73569f155526e2bc9f5707fc9a5f557da",
+      "original_class_count": 43,
+      "new_model_class_count": 24,
+      "case_normalized_shared_class_count": 20,
+      "threshold": 0.4,
+      "compatibility_warnings": []
+    },
+    "phase6_9_threshold": 0.4,
+    "comparison_scope": "Both models evaluated on identical Phase 6.12 test records and the shared label vocabulary."
+  },
+  "outputs": {
+    "model_artifact": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\artifacts\\phase6_13_jd_skill_consensus_model.joblib",
+    "metrics_report": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_13_jd_skill_consensus_model_metrics.json",
+    "test_predictions": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_13_jd_skill_test_predictions.csv",
+    "per_label_comparison": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_13_model_comparison.csv"
+  },
+  "deployment": {
+    "activated": false,
+    "database_modified": false,
+    "taxonomy_modified": false,
+    "requires_separate_evaluation_and_model_registry_approval": true
+  }
+}

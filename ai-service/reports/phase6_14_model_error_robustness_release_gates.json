@@ -1,0 +1,88 @@
+{
+  "phase": "6.14",
+  "status": "DIAGNOSTICS_COMPLETED_RELEASE_BLOCKED",
+  "model_name": "tfidf_ovr_sgd_jd_skill_consensus_model",
+  "label_type": "WEAK_SUPERVISION_CONSENSUS; NOT HUMAN_VERIFIED_GROUND_TRUTH",
+  "interpretation_warning": "All error metrics compare model outputs with algorithmically generated weak labels, not independent human ground truth.",
+  "inputs": {
+    "artifact": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\artifacts\\phase6_13_jd_skill_consensus_model.joblib",
+    "artifact_sha256": "d03bef2a6631103f3bd7679944191741cf797aa06af1d8e6ddb28c8502dbd821",
+    "phase6_13_report_sha256": "e36815a460559deaf27e7d041571bbcfa1cd568745f118bc14bb9a8f22eb9fa8",
+    "phase6_12_quality_report_sha256": "d8c39f3d15def39c09d53d992a4d62c3ad47d2024e92d37ff012c636f70063b8",
+    "test_records": 457,
+    "model_labels": 24,
+    "threshold": 0.55,
+    "test_label_coverage": 0.8260303687635575,
+    "test_weak_label_mentions_in_vocabulary": 1904
+  },
+  "metrics_against_weak_labels": {
+    "micro_precision": 0.8412180532898315,
+    "micro_recall": 0.8125,
+    "micro_f1": 0.8266096713865883,
+    "macro_precision": 0.7139696814922276,
+    "macro_recall": 0.6559771602025227,
+    "macro_f1": 0.6710593865691563,
+    "subset_accuracy": 0.3610503282275711
+  },
+  "error_summary": {
+    "exact_match_records": 165,
+    "over_prediction_records": 93,
+    "under_prediction_records": 100,
+    "mixed_error_records": 99,
+    "total_false_positives": 292,
+    "total_false_negatives": 357,
+    "high_priority_labels": 17
+  },
+  "robustness": {
+    "test": "case_and_whitespace_invariance",
+    "records_changed": 0,
+    "all_predictions_unchanged": true,
+    "scope_warning": "This is a narrow formatting-invariance check, not semantic, adversarial, domain-shift or fairness validation."
+  },
+  "release_gates": [
+    {
+      "gate": "phase6_13_artifact_and_prediction_integrity",
+      "status": "PASS",
+      "reason": "Artifact, test IDs, saved predictions and recomputed predictions align."
+    },
+    {
+      "gate": "weak_label_provenance_disclosed",
+      "status": "PASS",
+      "reason": "All labels are explicitly marked as algorithmically generated weak supervision."
+    },
+    {
+      "gate": "formatting_robustness",
+      "status": "PASS",
+      "reason": "0 test records changed after case/whitespace-only perturbation."
+    },
+    {
+      "gate": "test_label_vocabulary_coverage_at_least_95_percent",
+      "status": "BLOCKED",
+      "reason": "Observed coverage is 82.60%; required minimum is 95%."
+    },
+    {
+      "gate": "independent_human_ground_truth_available",
+      "status": "BLOCKED",
+      "reason": "Approved human annotations reported: 0. Weak labels cannot substitute for independent ground truth."
+    },
+    {
+      "gate": "production_activation",
+      "status": "BLOCKED",
+      "reason": "Phase 6.14 is an offline diagnostic only; human-ground-truth evaluation and separate registry approval are required."
+    }
+  ],
+  "blocked_gates": [
+    "test_label_vocabulary_coverage_at_least_95_percent",
+    "independent_human_ground_truth_available",
+    "production_activation"
+  ],
+  "deployment": {
+    "activated": false,
+    "database_modified": false,
+    "taxonomy_modified": false
+  },
+  "outputs": {
+    "per_label_error_analysis": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_14_per_label_error_analysis.csv",
+    "per_record_error_analysis": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_14_per_record_error_analysis.csv"
+  }
+}

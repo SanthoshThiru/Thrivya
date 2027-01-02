@@ -1,0 +1,137 @@
+{
+  "report_name": "THRIVYA Phase 6.3 Model Evaluation and Dataset Quality",
+  "phase": "6.3",
+  "scope": "Read-only evaluation-data audit and human-review preparation",
+  "resume_evaluation": {
+    "train_rows": 2253,
+    "evaluation_rows": 200,
+    "train_categories": 23,
+    "evaluation_categories": 3,
+    "train_category_counts": {
+      "ACCOUNTANT": 117,
+      "ADVOCATE": 57,
+      "AGRICULTURE": 62,
+      "APPAREL": 97,
+      "ARTS": 102,
+      "AUTOMOBILE": 36,
+      "AVIATION": 115,
+      "BANKING": 114,
+      "BPO": 21,
+      "BUSINESS-DEVELOPMENT": 118,
+      "CHEF": 114,
+      "CONSTRUCTION": 109,
+      "CONSULTANT": 115,
+      "DESIGNER": 105,
+      "DIGITAL-MEDIA": 93,
+      "ENGINEERING": 114,
+      "FINANCE": 117,
+      "FITNESS": 116,
+      "HEALTHCARE": 115,
+      "HR": 110,
+      "INFORMATION-TECHNOLOGY": 82,
+      "PUBLIC-RELATIONS": 110,
+      "SALES": 114
+    },
+    "evaluation_category_counts": {
+      "ADVOCATE": 61,
+      "INFORMATION-TECHNOLOGY": 37,
+      "TEACHER": 102
+    },
+    "evaluation_categories_not_seen_in_training": [
+      "TEACHER"
+    ],
+    "evaluation_rows_with_unseen_category": 102,
+    "train_duplicate_normalized_text_rows": 0,
+    "evaluation_duplicate_normalized_text_rows": 0,
+    "exact_normalized_text_overlap_between_splits": 0,
+    "id_overlap_between_splits": 0,
+    "id_overlap_sample": [],
+    "status": "REVIEW_REQUIRED",
+    "warnings": [
+      "Evaluation contains categories absent from training. Report these as unseen-category cases, not ordinary closed-set classification."
+    ],
+    "evaluation_protocol": {
+      "known_category_metrics": "Calculate only on evaluation rows whose labels exist in training.",
+      "unseen_category_metrics": "Report separately as open-set / out-of-taxonomy cases; do not pretend a closed-set classifier can predict a class it never saw.",
+      "split_integrity": "Check duplicate text and IDs. If person-level identity exists, group all records from the same person into one split."
+    }
+  },
+  "resume_model_metrics_artifacts": [
+    {
+      "exists": true,
+      "path": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\artifacts\\model_metrics.json",
+      "task": "resume_category_classification",
+      "model": "not declared",
+      "validation_method": "Stratified 80/20 split from cleaned training dataset",
+      "train_rows": 2253,
+      "train_class_count": 23,
+      "validation_accuracy": 0.6252771618625277,
+      "validation_macro_f1": 0.5774536137277142,
+      "validation_weighted_f1": 0.6101386631803721,
+      "provided_eval_rows": 200,
+      "provided_eval_shared_category_rows": 98,
+      "provided_eval_unseen_category_rows": 102,
+      "provided_eval_unseen_categories": [
+        "TEACHER"
+      ]
+    },
+    {
+      "exists": true,
+      "path": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\artifacts\\resume_classifier_svm_c2_metrics.json",
+      "task": "resume_category_classification",
+      "model": "TF-IDF + LinearSVC",
+      "validation_method": "Stratified 80/20 split from cleaned training dataset",
+      "train_rows": 2253,
+      "train_class_count": 23,
+      "validation_accuracy": 0.6895787139689579,
+      "validation_macro_f1": 0.6408899002126798,
+      "validation_weighted_f1": 0.6786862571261528,
+      "provided_eval_rows": 200,
+      "provided_eval_shared_category_rows": 98,
+      "provided_eval_unseen_category_rows": 102,
+      "provided_eval_unseen_categories": [
+        "TEACHER"
+      ]
+    }
+  ],
+  "jd_dataset": {
+    "rows": 3050,
+    "source_counts": {
+      "batuhanmtl": 234,
+      "nathansutton": 2816
+    },
+    "missing_title_rows": 0,
+    "missing_job_description_rows": 0,
+    "generated_skill_label_states": {
+      "LABELED": 3050
+    },
+    "rows_with_nonempty_generated_labels": 3050,
+    "rows_with_empty_generated_labels": 0,
+    "rows_with_malformed_generated_labels": 0,
+    "duplicate_normalized_job_description_rows": 6,
+    "mean_generated_skills_per_labeled_row": 11.06,
+    "generated_label_warning": "Dataset-provided skill labels are weak/silver labels. They are not independent human ground truth and must not be presented as such.",
+    "status": "PASS_WITH_WEAK_LABELS"
+  },
+  "legacy_processed_jd_jsonl": {
+    "exists": true,
+    "valid_json_lines": 3050,
+    "malformed_physical_lines": 0,
+    "malformed_line_number_sample": [],
+    "status": "PASS",
+    "note": "This legacy processed file is diagnostic only. The original Parquet dataset is the authoritative source for rebuilding valid records."
+  },
+  "outputs": {
+    "validated_jd_jsonl": "data/processed/keerthanshetty_jd_examples_validated.jsonl",
+    "human_annotation_queue": "reports/phase6_3_jd_annotation_queue.csv",
+    "annotation_sample_size": 100
+  },
+  "safety": {
+    "database_mutated": false,
+    "model_trained": false,
+    "model_artifacts_overwritten": false,
+    "model_activated": false,
+    "taxonomy_mappings_changed": false
+  },
+  "decision": "REVIEW_REQUIRED"
+}

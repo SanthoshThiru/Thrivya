@@ -1,0 +1,484 @@
+﻿skill,consensus_record_count
+Python,2336
+python,2336
+Data Science,2123
+data science,2123
+Data science,2123
+Machine Learning,1923
+machine learning,1901
+Machine learning,1896
+SQL,1889
+sql,1888
+Deep learning,428
+deep learning,428
+Deep Learning,428
+Tableau,384
+TensorFlow,337
+Tensorflow,335
+tensorflow,334
+NLP,318
+Spark,296
+Statistics,264
+AWS,230
+statistics,207
+Scala,185
+Hadoop,163
+JAVA,160
+Java,160
+PyTorch,152
+computer vision,142
+Computer Vision,142
+Computer vision,141
+Snowflake,133
+statistical analysis,125
+Data Analysis,104
+statistical modeling,100
+data analysis,98
+Git,89
+C++,78
+ETL,78
+data mining,77
+Databricks,75
+Statistical Analysis,73
+Statistical Modeling,69
+Natural Language Processing,66
+DevOps,61
+Computer Science,57
+Keras,57
+Data analysis,55
+Data Mining,53
+Docker,53
+Neural Networks,46
+Statistical analysis,46
+Communication,45
+MySQL,45
+Project Management,45
+IOS,43
+iOS,43
+Pytorch,41
+Data Engineering,40
+Power BI,40
+quantitative analysis,40
+Mathematics,38
+javascript,37
+Javascript,37
+JavaScript,37
+natural language processing,36
+Android,35
+Kubernetes,35
+neural networks,29
+Economics,28
+Operations Research,28
+Linux,27
+Matlab,27
+NoSQL,27
+Statistical modeling,27
+supervised learning,27
+unsupervised learning,27
+Data mining,26
+SQL Server,26
+communication,25
+git,25
+project management,25
+Agile,24
+Data Analytics,24
+data analytics,24
+machine learning models,23
+Monte Carlo Simulation,23
+PostgreSQL,22
+Supervised Learning,22
+Unsupervised Learning,22
+CI/CD,21
+computer science,21
+Algorithms,19
+data engineering,19
+Postgres,18
+Business Intelligence,17
+C#,17
+Jenkins,17
+Troubleshooting,16
+Active Directory,15
+Apache Spark,15
+Information Technology,15
+mathematics,15
+Ruby,15
+algorithms,14
+Business Analysis,14
+Elasticsearch,14
+Marketing Analytics,14
+ML,14
+Transformers,14
+MongoDB,13
+Quantitative Analysis,13
+Customer Service,12
+Big Data,11
+Data analytics,11
+Change Management,10
+MATLAB,10
+Physics,10
+pytorch,10
+Risk Management,10
+Typescript,10
+TypeScript,10
+Confluence,9
+economics,9
+Perl,9
+probability theory,9
+Scrum,9
+business intelligence,8
+Cloud Computing,8
+Oracle,8
+PHP,8
+React,8
+Sampling,8
+spark,8
+Strategic Planning,8
+Teradata,8
+Agile development,7
+Angular,7
+Business Analytics,7
+cloud computing,7
+Customer Segmentation,7
+DNS,7
+Generative AI,7
+Google Sheets,7
+Machine Learning Models,7
+Microsoft Azure,7
+neural nets,7
+operations research,7
+PERL,7
+Apache Airflow,6
+business analysis,6
+Contract Management,6
+customer segmentation,6
+Data collection,6
+Data engineering,6
+Distributed Computing,6
+ElasticSearch,6
+GIS,6
+Market Research,6
+Microservices,6
+Operational Research,6
+Project management,6
+Rust,6
+web analytics,6
+Agile Development,5
+Artificial Neural Networks,5
+Computer science,5
+data architecture,5
+Data Architecture,5
+data collection,5
+distributed computing,5
+Flask,5
+Haskell,5
+measurement,5
+Node.js,5
+OpenCV,5
+Operating Systems,5
+Quantitative analysis,5
+risk management,5
+semi-supervised learning,5
+.NET,4
+Business Intelligence Tools,4
+Cloud computing,4
+COBIT,4
+Computational Biology,4
+Cyber Security,4
+Cybersecurity,4
+data models,4
+Data Warehouse,4
+data warehouse,4
+Database Management Systems,4
+DataBricks,4
+docker,4
+epidemiology,4
+IoT,4
+marketing analytics,4
+Marketing analytics,4
+MS Excel,4
+Natural language processing,4
+Neural networks,4
+Probability Theory,4
+Redis,4
+Risk Assessment,4
+SaaS,4
+Selenium,4
+VoIP,4
+Actuarial Sciences,3
+Agile Project Management,3
+artificial neural networks,3
+bash,3
+Bash,3
+BI,3
+big data,3
+Biostatistics,3
+business analytics,3
+Business Intelligence tools,3
+business intelligence tools,3
+CRM,3
+Data Collection,3
+data infrastructure,3
+Data Modelling,3
+Data processing,3
+Data security,3
+FastAPI,3
+Financial Analysis,3
+financial analysis,3
+Fraud Detection,3
+information extraction,3
+OCR,3
+parsing,3
+PowerShell,3
+pricing strategy,3
+Project Management Principles,3
+Query Languages,3
+relational database,3
+Revenue Management,3
+Statistical modeling techniques,3
+Unsupervised learning,3
+Visual Studio,3
+Accounting,2
+agile development,2
+agile software development,2
+Agile software development,2
+algebra,2
+Apache Kafka,2
+Asana,2
+Big data,2
+Biomedical Engineering,2
+biostatistics,2
+Blockchain,2
+Business analytics,2
+computational biology,2
+Computational Linguistics,2
+Control Theory,2
+CSS,2
+Customer service,2
+cybersecurity,2
+Data architecture,2
+data privacy,2
+Data Processing,2
+DB2,2
+Digital Media,2
+Electrical Engineering,2
+Epidemiology,2
+generative AI,2
+genomics,2
+Genomics,2
+GraphQL,2
+Healthcare Analytics,2
+Image Recognition,2
+Industrial Engineering,2
+Information Extraction,2
+IT,2
+keras,2
+Kotlin,2
+Machine Learning models,2
+machine-learning models,2
+Market Analysis,2
+MatLab,2
+Network Architecture,2
+Network Engineering,2
+noSQL,2
+OLAP databases,2
+Operations Management,2
+prediction,2
+Predictive Maintenance,2
+program management,2
+research design,2
+risk assessment,2
+Risk management,2
+root cause analysis,2
+sampling,2
+SAP,2
+Scientific Methods,2
+Signal Processing,2
+signal processing,2
+Software Design,2
+speech recognition,2
+SSIS,2
+Strategic Thinking,2
+Supervised learning,2
+Switches,2
+task scheduling,2
+unstructured data,2
+Web Analytics,2
+Web analytics,2
+Web Services,2
+Active listening,1
+actuarial sciences,1
+AGILE development,1
+Analytical thinking,1
+analytical thinking,1
+Analytical Thinking,1
+AngularJS,1
+Apache Hadoop,1
+AR,1
+Artificial neural networks,1
+Asset Management,1
+aws,1
+Big Data Analysis,1
+biology,1
+blockchain,1
+blockchain technology,1
+Blockchain Technology,1
+Business communication,1
+Business intelligence,1
+Business intelligence tools,1
+Business Law,1
+chemistry,1
+Clinical Trials,1
+Cloud Technologies,1
+Cloud technologies,1
+cloud technologies,1
+CMM,1
+COBOL,1
+Cold Calling,1
+Computational biology,1
+computational linguistics,1
+Computational linguistics,1
+computer programming,1
+CUDA,1
+Customer segmentation,1
+CUSTOMER SERVICE,1
+Customer-care,1
+Data infrastructure,1
+Data Infrastructure,1
+Data Models,1
+data processing,1
+data quality analysis,1
+Data Security,1
+Database systems,1
+Design,1
+Design Thinking,1
+develop models,1
+digital media,1
+Digital Signal Processing,1
+Disaster Recovery,1
+Distributed computing,1
+Economic principles,1
+energy storage,1
+English,1
+fastAPI,1
+Financial analysis,1
+Financial Engineering,1
+Financial Forecasting,1
+financial forecasting,1
+Financial Management,1
+flask,1
+Fraud detection,1
+game theory,1
+Game Theory,1
+GDPR,1
+genetics,1
+GIT,1
+Google Slides,1
+GPS,1
+Grafana,1
+Health Informatics,1
+Healthcare data analytics,1
+human physiology,1
+Human Physiology,1
+Informatics,1
+Information Classification,1
+Information extraction,1
+Information Security,1
+Information Security Principles,1
+IT Security,1
+IT security,1
+Knowledge Base,1
+Langchain,1
+LDAP,1
+Linguistics,1
+LINUX,1
+linux,1
+Lisp,1
+Litmos,1
+Logging,1
+management consulting,1
+marketing channels,1
+Measurement,1
+Meet deadlines,1
+Metadata,1
+Microsoft Access,1
+molecular biology,1
+Molecular Biology,1
+MS-SQL Server,1
+Natural Language processing,1
+Nessus,1
+NOSQL,1
+Numeracy,1
+OLAP,1
+OneDrive,1
+online learning,1
+Online Learning,1
+Operating systems,1
+operating systems,1
+Operational Resilience,1
+PeopleSoft,1
+Pharmacology,1
+Prediction,1
+predictive maintenance,1
+Pricing Strategy,1
+Probability theory,1
+product knowledge,1
+Program management,1
+Program Management,1
+Project Management Framework,1
+Project Management Software,1
+psychology,1
+public health,1
+Quantitative data analysis,1
+Query languages,1
+query languages,1
+Records Management,1
+Remote Sensing,1
+Remote sensing,1
+remote sensing,1
+renewable energy technologies,1
+Research design,1
+REST APIs,1
+Risk Modelling,1
+risk quantification,1
+Root cause analysis,1
+SAP Analytics Cloud,1
+SAP R/3,1
+SAS programming language,1
+Scientific methods,1
+Search Engines,1
+Securities,1
+SEM,1
+Semi-supervised Learning,1
+Signal processing,1
+Social network analysis,1
+social network analysis,1
+Social Network Analysis,1
+Social Science,1
+social sciences,1
+software design,1
+Software Development Methodologies,1
+Speech recognition,1
+Statistical Modeling Techniques,1
+statistical process control,1
+Stats,1
+Strategic planning,1
+Strategic thinking,1
+strategic thinking,1
+Supplier Management,1
+Supply Chain Management,1
+supply chain management,1
+Survey data analysis,1
+System design,1
+system design,1
+system thinking,1
+Systems Thinking,1
+systems-thinking,1
+TABLEAU,1
+Team Building,1
+Trello,1
+troubleshooting,1
+Unstructured Data,1
+UX,1
+Web services,1
+Work independently,1
+Yield Management,1

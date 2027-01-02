@@ -1,0 +1,52 @@
+{
+  "phase": "6.9",
+  "status": "EXPERIMENTAL_MODEL_TRAINED_AND_EVALUATED_ON_SILVER_LABELS",
+  "model_name": "tfidf_ovr_logistic_regression_jd_skill_baseline",
+  "algorithm": "TF-IDF word unigrams/bigrams + One-vs-Rest SGDClassifier (log-loss)",
+  "label_type": "WEAK_SILVER_LABEL; NOT human-verified ground truth",
+  "interpretation_warning": "Metrics measure agreement with generated silver labels only. They are not human-ground-truth accuracy, hiring prediction quality, or production readiness.",
+  "split_counts": {
+    "train": 2135,
+    "validation": 458,
+    "test": 457
+  },
+  "training_label_count_before_frequency_filter": 6756,
+  "retained_model_label_count": 43,
+  "min_label_frequency": 60,
+  "excluded_rare_label_count": 6713,
+  "test_label_coverage_in_model_vocabulary": 0.3664784187172247,
+  "test_label_mentions_total": 4958,
+  "test_label_mentions_retained": 1817,
+  "threshold_selected_on_validation_micro_f1": 0.4,
+  "validation_micro_f1_by_threshold": {
+    "0.2": 0.6508696748172422,
+    "0.25": 0.6481721545242416,
+    "0.3": 0.6502384737678856,
+    "0.35": 0.6562584118438762,
+    "0.4": 0.6575267343021661,
+    "0.45": 0.6566248256624826,
+    "0.5": 0.6574335782928208,
+    "0.55": 0.6545977011494253,
+    "0.6": 0.6534538035558146
+  },
+  "test_metrics_against_silver_labels": {
+    "micro_precision": 0.6506287588846364,
+    "micro_recall": 0.654925701706109,
+    "micro_f1": 0.6527701590784422,
+    "macro_precision": 0.486628951216162,
+    "macro_recall": 0.45423861249803094,
+    "macro_f1": 0.45779443657069757,
+    "subset_accuracy": 0.16630196936542668
+  },
+  "outputs": {
+    "model_artifact": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\artifacts\\phase6_9_jd_skill_baseline.joblib",
+    "metrics_report": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_9_jd_skill_baseline_metrics.json",
+    "test_predictions": "C:\\Users\\LENOVO\\Thrivya\\ai-service\\reports\\phase6_9_jd_skill_test_predictions.csv"
+  },
+  "deployment": {
+    "activated": false,
+    "database_modified": false,
+    "taxonomy_modified": false,
+    "requires_separate_review_and_model_registry_approval": true
+  }
+}

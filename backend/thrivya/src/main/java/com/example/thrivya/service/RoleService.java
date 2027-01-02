@@ -43,6 +43,7 @@ public class RoleService {
     private final AiServiceClient aiServiceClient;
     private final RoleOnetMappingService roleOnetMappingService;
     private final AiPredictionRecordService aiPredictionRecordService;
+    private final ActiveModelInferenceService activeModelInferenceService;
 
     /**
      * Generates a maximum of five role suggestions
@@ -119,14 +120,15 @@ public class RoleService {
                 .toList();
 
         Map<String, Object> aiResponse;
+        Map<String, Object> activeModel = activeModelInferenceService.resolve(
+                "role_recommendation_relevance", "onet_weighted_role_ranker");
         try {
-            aiResponse = aiServiceClient.rankRoles(
-                    Map.of(
-                            "skills", userSkillNames.stream().sorted().toList(),
-                            "limit", approvedOnetCodes.size(),
-                            "onet_soc_codes", approvedOnetCodes
-                    )
-            );
+            Map<String, Object> request = new HashMap<>();
+            request.put("skills", userSkillNames.stream().sorted().toList());
+            request.put("limit", approvedOnetCodes.size());
+            request.put("onet_soc_codes", approvedOnetCodes);
+            request.put("model_registry", activeModel);
+            aiResponse = aiServiceClient.rankRoles(request);
         } catch (RuntimeException exception) {
             throw new ResponseStatusException(
                     HttpStatus.SERVICE_UNAVAILABLE,
@@ -141,6 +143,13 @@ public class RoleService {
                     HttpStatus.BAD_GATEWAY,
                     "The role intelligence service returned an empty response."
             );
+        }
+
+        if (!String.valueOf(activeModel.get("model_version")).equals(String.valueOf(aiResponse.get("model_version")))
+                || !String.valueOf(activeModel.get("artifact_sha256")).equalsIgnoreCase(String.valueOf(aiResponse.get("artifact_sha256")))
+                || !String.valueOf(activeModel.get("registry_entry_id")).equals(String.valueOf(aiResponse.get("registry_entry_id")))) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT,
+                    "AI service response does not match the active model registry pointer.");
         }
 
         String datasetVersion = String.valueOf(
@@ -240,9 +249,14 @@ public class RoleService {
                             ? occupation.get("profile_skill_overlap_percent")
                             : occupation.get("profile_alignment_percent")
             );
+            // relevanceScore now carries the candidate composite ranking score.
+            // Keep profileSkillOverlapPercent separately as its original diagnostic.
+            double compositeRankScorePercent = readNumeric(
+                    occupation.get("composite_rank_score_percent")
+            );
             double normalizedScore = Math.max(
                     0.0,
-                    Math.min(1.0, profileSkillOverlapPercent / 100.0)
+                    Math.min(1.0, compositeRankScorePercent / 100.0)
             );
 
             double technicalCoveragePercent = readNumeric(
@@ -442,8 +456,8 @@ public class RoleService {
         String predictionId = aiPredictionRecordService.record(
                 user,
                 "role_recommendation",
-                "onet_weighted_role_ranker",
-                datasetVersion + ":" + rankingMethod,
+                String.valueOf(activeModel.get("model_name")),
+                String.valueOf(activeModel.get("model_version")) + ":" + datasetVersion + ":" + rankingMethod,
                 "O*NET",
                 rankedRoleLabels,
                 "role-ranker|" + datasetVersion + "|" + rankingMethod

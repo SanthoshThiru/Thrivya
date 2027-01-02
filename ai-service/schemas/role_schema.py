@@ -4,6 +4,16 @@ import re
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 
+class ActiveModelReference(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    registry_entry_id: int = Field(gt=0)
+    task: str = Field(min_length=1, max_length=100)
+    model_name: str = Field(min_length=1, max_length=100)
+    model_version: str = Field(min_length=1, max_length=160)
+    artifact_relative_path: str = Field(min_length=1, max_length=500)
+    artifact_sha256: str = Field(pattern=r"^[a-fA-F0-9]{64}$")
+
+
 class RoleRankRequest(BaseModel):
 
     model_config = ConfigDict(extra="forbid")
@@ -20,6 +30,8 @@ class RoleRankRequest(BaseModel):
         le=10,
         description="Maximum number of occupation suggestions."
     )
+
+    model_registry: ActiveModelReference | None = None
 
     onet_soc_codes: list[str] | None = Field(
         default=None,

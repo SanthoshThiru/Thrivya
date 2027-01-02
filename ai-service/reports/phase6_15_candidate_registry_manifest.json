@@ -1,0 +1,57 @@
+{
+  "manifest_schema_version": "1.0",
+  "phase": "6.15",
+  "candidate": {
+    "task": "jd_skill_extraction",
+    "model_name": "tfidf_ovr_sgd_jd_skill_consensus_model",
+    "model_version": "phase6_13_d03bef2a6631",
+    "algorithm": "TF-IDF word unigrams/bigrams + One-vs-Rest SGDClassifier (log-loss)",
+    "label_type": "WEAK_SUPERVISION_NOT_HUMAN_VERIFIED",
+    "source_artifact": "phase6_13_jd_skill_consensus_model.joblib",
+    "source_artifact_sha256": "d03bef2a6631103f3bd7679944191741cf797aa06af1d8e6ddb28c8502dbd821",
+    "source_artifact_relative_path": "artifacts/phase6_13_jd_skill_consensus_model.joblib",
+    "phase6_13_report_sha256": "e36815a460559deaf27e7d041571bbcfa1cd568745f118bc14bb9a8f22eb9fa8",
+    "phase6_14_report_sha256": "9b900514abdc024a351be86a850ae4188d32883ca7fdce6c56a8c2fdc25b351a",
+    "test_record_count": 457,
+    "model_label_count": 24,
+    "test_label_vocabulary_coverage": 0.8260303687635575,
+    "weak_label_metrics": {
+      "micro_precision": 0.8412180532898315,
+      "micro_recall": 0.8125,
+      "micro_f1": 0.8266096713865883,
+      "macro_precision": 0.7139696814922276,
+      "macro_recall": 0.6559771602025227,
+      "macro_f1": 0.6710593865691563,
+      "subset_accuracy": 0.3610503282275711
+    }
+  },
+  "governance": {
+    "candidate_manifest_only": true,
+    "registry_registration_allowed": false,
+    "approval_allowed": false,
+    "activation_allowed": false,
+    "deployment_allowed": false,
+    "human_ground_truth_verified": false,
+    "release_gates": {
+      "phase6_13_artifact_and_prediction_integrity": "PASS",
+      "weak_label_provenance_disclosed": "PASS",
+      "formatting_robustness": "PASS",
+      "test_label_vocabulary_coverage_at_least_95_percent": "BLOCKED",
+      "independent_human_ground_truth_available": "BLOCKED",
+      "production_activation": "BLOCKED"
+    },
+    "blocking_gates": [
+      "test_label_vocabulary_coverage_at_least_95_percent",
+      "independent_human_ground_truth_available",
+      "production_activation"
+    ],
+    "reason": "Current blocked gates: test_label_vocabulary_coverage_at_least_95_percent, independent_human_ground_truth_available, production_activation. This phase is a manifest-only preflight; it never registers, approves, activates or deploys a model. Weak-supervision labels alone do not establish human-ground-truth model quality."
+  },
+  "java_registry_compatibility": {
+    "existing_registry_workflow": "Spring Boot Placement Cell model registry",
+    "registration_payload_generated": false,
+    "evaluation_report_id": null,
+    "comparison_id": null,
+    "note": "Do not submit this JD-skill model to the existing Java registry yet. A persisted evaluation report and a qualifying comparison are required; the current Phase 6.13/6.14 evidence is weak-label-only and the release gates are blocked."
+  }
+}
